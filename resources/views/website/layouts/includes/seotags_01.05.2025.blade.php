@@ -1,0 +1,21 @@
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+<title>CloudFrame</title>
+<meta name="description" content="The Cure for COBOL COBOL to Java. In place or to the Cloud. Ready to Find Out More? REQUEST A DEMO Request a Demo Simplify your IT environment, unlock hidden business potential, and maintain agility in the digital age. With CloudFrame, you are in control! https://www.youtube.com/watch?v=3a9WcQir958 Telecom Saves $4m a Year by reducing MIPS usage">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="CloudFrame">
+<meta property="og:description" content="The Cure for COBOL COBOL to Java. In place or to the Cloud. Ready to Find Out More? REQUEST A DEMO Request a Demo Simplify your IT environment, unlock hidden business potential, and maintain agility in the digital age. With CloudFrame, you are in control! https://www.youtube.com/watch?v=3a9WcQir958 Telecom Saves $4m a Year by reducing MIPS usage">
+<meta property="og:image" content="https://cloudframe.com/website/assets/images/why-cloudframe.webp">
+<meta property="og:image:alt" content="Why CloudFrame?">
+<meta property="og:url" content="https://cloudframe.com/">
+<meta property="og:site_name" content="CloudFrame">
+
+<meta name="twitter:title" content="CloudFrame">
+<meta name="twitter:description" content="The Cure for COBOL COBOL to Java. In place or to the Cloud. Ready to Find Out More? REQUEST A DEMO Request a Demo Simplify your IT environment, unlock hidden business potential, and maintain agility in the digital age. With CloudFrame, you are in control! https://www.youtube.com/watch?v=3a9WcQir958 Telecom Saves $4m a Year by reducing MIPS usage">
+<meta name="twitter:image" content="https://cloudframe.com/website/assets/images/why-cloudframe.webp">
+<meta name="twitter:image:alt" content="Why CloudFrame?">
+<meta name="twitter:domain" content="cloudframe.com">
+
+<link rel="canonical" href="https://cloudframe.com/">

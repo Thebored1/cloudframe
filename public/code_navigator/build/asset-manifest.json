@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "./code_navigator/build/static/css/main.31b30617.css",
+    "main.js": "./code_navigator/build/static/js/main.e003c424.js",
+    "static/js/453.cef4c2a4.chunk.js": "./code_navigator/build/static/js/453.cef4c2a4.chunk.js",
+    "index.html": "./code_navigator/build/index.html",
+    "static/media/left-arrow.svg": "./code_navigator/build/static/media/left-arrow.f49968db7913f88f68cbc9468850e831.svg",
+    "static/media/CF-Logo-Mark-Blue.svg": "./code_navigator/build/static/media/CF-Logo-Mark-Blue.0b9c2e59a23c67557793aeec90918947.svg",
+    "static/media/CF-Logo-Mark-White.svg": "./code_navigator/build/static/media/CF-Logo-Mark-White.10c990830e5b178828f8a0292039784c.svg",
+    "main.31b30617.css.map": "./code_navigator/build/static/css/main.31b30617.css.map",
+    "main.e003c424.js.map": "./code_navigator/build/static/js/main.e003c424.js.map",
+    "453.cef4c2a4.chunk.js.map": "./code_navigator/build/static/js/453.cef4c2a4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.31b30617.css",
+    "static/js/main.e003c424.js"
+  ]
+}

@@ -1,0 +1,68 @@
+/* Override START */
+:root{
+    --volgh-primary-rgb: 10, 77, 220;
+    --volgh-primary-hover: #0751f0;
+    --volgh-primary-border: #0a4ddc;
+}
+
+/* Header */
+.header {
+    padding-block-start: .1rem;
+    padding-block-end: .1rem;
+}
+@media (min-width: 992px) {
+    .app-header {
+        padding-inline-start: 170px;
+    }
+}
+
+/* Sidebar */
+.sidebar-mini .app-sidebar {
+    width: 170px;
+}
+.side-header {
+    height: unset;
+}
+@media (min-width: 992px) {
+    .side-header {
+        width: 170px;
+    }
+}
+
+.sidebar-mini .side-menu {
+    margin-block-start: 5px;
+}
+.side-menu .sub-category {
+    padding: 10px 0px;
+}
+.side-menu__item {
+    padding: 2px 0px;
+}
+
+/* Content */
+@media (min-width: 992px) {
+    .app-content {
+        margin-inline-start: 170px;
+    }
+}
+
+.app-content .side-app {
+    padding: 0 7px;
+}
+
+/* Footer */
+@media (min-width: 992px) {
+    .sidebar-mini footer.footer {
+        padding-block-start: .4rem;
+        padding-inline-end: 1.25rem;
+        padding-block-end: .4rem;
+        padding-inline-start: 170px;
+    }
+}
+
+/* Login */
+.login-img .bg-img:before {
+    background: #020114;
+}
+
+/* Override END */

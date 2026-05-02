@@ -1,0 +1,195 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@font-face {
+    font-family: 'JetBrains Mono';
+    src: url("/public/website/assets/fonts/JetBrains_Mono/JetBrainsMono-VariableFont_wght.ttf");
+    /* font-display: swap; */
+}
+@font-face {
+    font-family: 'Inter';
+    src: url("/public/website/assets/fonts/Inter/Inter-VariableFont_opsz,wght.ttf");
+    /* font-display: swap; */
+}
+
+body{
+    font-family: "JetBrains Mono";
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+/* HEADER RESPONSIVE=================
+===================================== */
+@media (max-width: 765px) {
+    .hideHeader {
+        display: none;
+    }
+
+    .showHeader {
+        display: block;
+    }
+}
+
+@media (max-width: 1167px) {
+    .link-item {
+        padding: .5rem .9rem !important;
+        /* background-color: red; */
+        font-size: 14px;
+    }
+
+    .menuSubBtn {
+        padding: .4rem 1.2rem !important;
+        font-size: 14px;
+    }
+
+    #logo {
+        width: 170px;
+    }
+}
+
+@media (max-width: 915px) {
+    .link-item {
+        padding: .4rem .7rem !important;
+        /* background-color: red; */
+        font-size: 14px;
+    }
+
+    .menuSubBtn {
+        padding: .3rem 1rem !important;
+        font-size: 14px;
+    }
+
+    #logo {
+        width: 150px;
+    }
+}
+
+@media (max-width: 837px) {
+    .link-item {
+        padding: .3rem .5rem !important;
+        /* background-color: red; */
+        font-size: 14px;
+    }
+
+    .menuSubBtn {
+        padding: .3rem .7rem !important;
+        font-size: 14px;
+    }
+
+    #logo {
+        width: 140px;
+    }
+}
+
+
+/* FOOTER RESPONSVIE=========
+=============================  */
+/* .social-icons{
+   background: red;
+   display: flex;
+   gap: 4rem;
+ } */
+
+@media (max-width: 1394px) {
+    .footerWrapper {
+        padding: 0 3rem;
+    }
+}
+
+@media (max-width: 826px) {
+    .footerWrapper {
+        padding: 0 3rem;
+    }
+}
+
+@media (max-width: 550px) {
+    .footerWrapper {
+        padding: 0 1.5rem;
+    }
+
+    .footerLogo {
+        width: 210px !;
+    }
+}
+
+@media (max-width: 400px) {
+    .footerWrapper {
+        padding: 0 1rem;
+    }
+
+    .footerLogo {
+        width: 200px !;
+    }
+
+}
+
+
+/* WATH DEMO : STYLING : M O D A L=========
+=========================================== */
+/* The Modal (background) */
+.modal {
+    display: none;
+    /*Hidden by default*/
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    /* overflow: auto; */
+    /* background-color: rgb(182, 182, 182); */
+    background-color: rgba(99, 99, 99, 0.4);
+    /* Black w/ opacity */
+    backdrop-filter: blur(10px);
+}
+
+/* Modal Content */
+.modal-content {
+    position: relative;
+    /* background-color: #fff; */
+    /* margin: 13% auto; */
+    /* padding:  3rem 0; */
+    width: 90%;
+    max-width: 700px;
+    border-radius: 16px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Close Button */
+.closeBtn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    /* color: #aaa;
+  font-size: 28px;
+  font-weight: bold; */
+    z-index: 2;
+}
+
+.closeBtn:hover,
+.closeBtn:focus {
+    color: black;
+    cursor: pointer;
+}
+
+/* CLOSE WATCH MODAL DEMO ========= */
+
+.td-p-lr-3_5 tbody tr td{
+    @apply px-3.5 md:px-0;
+}
+
+button.active{
+    @apply bg-normalBlue text-lightBlue font-bold;
+}
+
+a.active{
+    @apply bg-normalBlue text-lightBlue font-bold;
+}
+
+ul li.active{
+    @apply text-normalBlue font-bold;
+}

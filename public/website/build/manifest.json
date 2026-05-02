@@ -1,0 +1,21 @@
+{
+  "public/website/assets/fonts/Inter/Inter-VariableFont_opsz,wght.ttf": {
+    "file": "assets/Inter-VariableFont_opsz_wght-c8O0ljhh.ttf",
+    "src": "public/website/assets/fonts/Inter/Inter-VariableFont_opsz,wght.ttf"
+  },
+  "public/website/assets/fonts/JetBrains_Mono/JetBrainsMono-VariableFont_wght.ttf": {
+    "file": "assets/JetBrainsMono-VariableFont_wght-CzDCK01m.ttf",
+    "src": "public/website/assets/fonts/JetBrains_Mono/JetBrainsMono-VariableFont_wght.ttf"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-Docq0t8Z.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-CEsE5a7F.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  }
+}
