@@ -61,8 +61,8 @@
             <h2 class="text-3xl md:text-5xl font-bold">CloudFrame on Azure Marketplace</h2>
             <p class="text-sm md:text-lg mt-8">CloudFrame chelps organizations gather information about their current mainframe infrastructure and applications and forecast the products and costs required to deploy on Azure.</p>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-6">
-                <a href="https://calendly.com/cloudframe-introduction-mac-boyle/30min" class="inline-block text-base px-12 rounded-full bg-white text-darkBlue border border-border border-opacity-20 py-3 w-full">Schedule a Call</a>
-                <a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps?search=cloudframe&page=1" class="inline-block text-base px-12 rounded-full bg-black text-white border border-border border-opacity-20 py-3 w-full">Azure Marketplace</a>
+                <a href="https://calendly.com/CloudFrame-introduction-mac-boyle/30min" class="inline-block text-base px-12 rounded-full bg-white text-darkBlue border border-border border-opacity-20 py-3 w-full">Schedule a Call</a>
+                <a href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps?search=CloudFrame&page=1" class="inline-block text-base px-12 rounded-full bg-black text-white border border-border border-opacity-20 py-3 w-full">Azure Marketplace</a>
             </div>
         </div>
     </section>

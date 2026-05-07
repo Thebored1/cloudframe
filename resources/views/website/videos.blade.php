@@ -5,14 +5,52 @@
 -->
 @extends('website.layouts.main')
 
+@section('title', 'Mainframe Modernization Videos & Insights | CloudFrame')
+@section('meta_description', 'Watch CloudFrame videos on mainframe modernization, COBOL transformation, and legacy application modernization—insights, strategies, and expert perspectives.')
+@section('canonical', 'https://CloudFrame.com/videos')
+@section('schema')
+    @if(isset($videos) && $videos->count())
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "ItemList",
+                "itemListElement": [
+                    @foreach($videos as $index => $video)
+                        {
+                            "@type": "ListItem",
+                            "position": {{ $index + 1 }},
+                            "item": {
+                                "@type": "VideoObject",
+                                "name": "CloudFrame mainframe modernization video",
+                                "description": "CloudFrame mainframe modernization video",
+                                "contentUrl": "{{ $video->url }}",
+                                "embedUrl": "{{ $video->url }}"
+                            }
+                        }@if(!$loop->last),@endif
+                    @endforeach
+                ]
+            }
+        </script>
+    @endif
+@endsection
+
+@section('breadcrumbs')
+    @include('website.layouts.includes.breadcrumbs', [
+        'crumbs' => [
+            ['label' => 'Home', 'url' => route('home')],
+            ['label' => 'Videos']
+        ]
+    ])
+@endsection
+
 @section('content')
 <div class="relative text-[#d9d9d9] pt-20 lg:pt-36">
     <section class="font-[Manrope]">
         <video class="absolute top-0 left-0 w-full object-cover z-0" autoplay="" muted="" loop="" playsinline="" id="myvideo">
-            <source src="https://staging.cloudframe.com/website/assets/Scrolling Code.mp4" type="video/mp4">
+            <source src="https://staging.CloudFrame.com/website/assets/Scrolling Code.mp4" type="video/mp4">
         </video>
         <div class="relative text-center text-darkblue">
-            <h1 class="font-medium text-white text-[1.5rem] md:text-[3.5rem] uppercase">Videos</h1>
+            <h1 class="font-medium text-white text-[1.5rem] md:text-[3.5rem] uppercase">Mainframe Modernization Videos</h1>
             <div class="mt-3 mb-5">
             </div>
         </div>
@@ -22,7 +60,7 @@
         <div id="loader" class="absolute top-0 left-0 flex flex-col items-center justify-center p-4 h-full w-full bg-white">
             <div class="w-12 h-12 border-4 border-blue-500 border-dashed rounded-full animate-spin"></div>
         </div>
-        <a href="https://www.youtube.com/@cloudframe1523?sub_confirmation=1" target="_blank" style="display: inline-block" class="mb-4">
+        <a href="https://www.youtube.com/@CloudFrame1523?sub_confirmation=1" target="_blank" style="display: inline-block" class="mb-4">
             <div style="display: flex; align-items: center; background-color: #FF0000; color: white; padding: 8px 15px; border-radius: 50px; font-family: Arial, sans-serif; font-size: 14px;">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="white" style="margin-right: 8px;">
                     <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
@@ -52,16 +90,24 @@
                     Date: 17 Sep, 2025
                     Ref: Elango
                     Changes: Change link from mac boyle to jonathan morris
-                    Og: <a href="https://calendly.com/cloudframe-introduction-mac-boyle/30min">
+                    Og: <a href="https://calendly.com/CloudFrame-introduction-mac-boyle/30min">
                         <p class="px-10">Schedule a Call</p>
                     </a>
                 -->
-                <a href="https://calendly.com/jonathan-morris-cloudframe/30min">
+                <a href="https://calendly.com/jonathan-morris-CloudFrame/30min">
                     <p class="px-10">Schedule a Call</p>
                 </a>
             </button>
         </div>
     </section>
+    @include('website.layouts.includes.internal-links', [
+        'links' => [
+            ['label' => 'Resources', 'url' => route('resources')],
+            ['label' => 'Partners', 'url' => route('partners')],
+            ['label' => 'CodeNavigator', 'url' => route('codeNavigatorDetail')],
+            ['label' => 'Atlas', 'url' => route('atlas')]
+        ]
+    ])
 </div>
 @endsection
 

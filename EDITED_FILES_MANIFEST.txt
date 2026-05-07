@@ -1,0 +1,84 @@
+Edited Files Package Manifest
+Generated: 2026-04-10 12:29:36
+Root: C:\Users\paper\Downloads\cloudframe.com_2026-03-31
+
+New items added:
+ - public\\website\\assets\\Image.jpeg
+ - public\\website\\assets\\Mainframe-Application-Modernization-Software.pdf
+ - public\\website\\assets\\Mainframes_2026_Global-Cameo-video_CloudFrame.webm
+ - resources\\views\\website\\home.blade.php.bak-2026-04-09-1900
+
+New folders created/used for added items:
+ - public\\website\\assets\
+ - resources\\views\\website\
+
+Edited files (relative path | absolute path):
+ - app\Http\Controllers\website\PageController.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\app\Http\Controllers\website\PageController.php
+ - app\Http\Controllers\website\PageController_25.04.2025.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\app\Http\Controllers\website\PageController_25.04.2025.php
+ - cloudframe_changes_2026-04-07\resources\views\website\home.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\cloudframe_changes_2026-04-07\resources\views\website\home.blade.php
+ - Image.jpeg | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\Image.jpeg
+ - public\code_navigator\build\index.html | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\code_navigator\build\index.html
+ - public\code_navigator\build\static\css\main.31b30617.css | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\code_navigator\build\static\css\main.31b30617.css
+ - public\code_navigator\build\static\js\main.e003c424.js | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\code_navigator\build\static\js\main.e003c424.js
+ - public\code_navigator\build_old\index.html | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\code_navigator\build_old\index.html
+ - public\code_navigator\build_old\static\css\main.31b30617.css | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\code_navigator\build_old\static\css\main.31b30617.css
+ - public\code_navigator\build_old\static\js\main.92aa2afc.js | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\code_navigator\build_old\static\js\main.92aa2afc.js
+ - public\dev\components\footer.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\dev\components\footer.php
+ - public\dev\components\footer1.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\dev\components\footer1.php
+ - public\dev\pages\about.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\dev\pages\about.php
+ - public\dev\pages\codenavigator.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\dev\pages\codenavigator.php
+ - public\dev\pages\continuity.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\dev\pages\continuity.php
+ - public\dev\pages\cost.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\dev\pages\cost.php
+ - public\dev\pages\innovation.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\dev\pages\innovation.php
+ - public\old\code_navigator\build\index.html | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\old\code_navigator\build\index.html
+ - public\old\code_navigator\build\static\css\main.31b30617.css | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\old\code_navigator\build\static\css\main.31b30617.css
+ - public\old\code_navigator\build\static\js\main.92aa2afc.js | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\old\code_navigator\build\static\js\main.92aa2afc.js
+ - public\sitemap.xml | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\sitemap.xml
+ - public\website\assets\Image.jpeg | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\website\assets\Image.jpeg
+ - public\website\assets\Mainframe-Application-Modernization-Software.pdf | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\website\assets\Mainframe-Application-Modernization-Software.pdf
+ - public\website\assets\Mainframes_2026_Global-Cameo-video_CloudFrame.webm | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\public\website\assets\Mainframes_2026_Global-Cameo-video_CloudFrame.webm
+ - resources\views\website\about.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\about.blade.php
+ - resources\views\website\about_2026-03-26.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\about_2026-03-26.blade.php
+ - resources\views\website\atlas.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\atlas.blade.php
+ - resources\views\website\atlas_12.09.2025.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\atlas_12.09.2025.blade.php
+ - resources\views\website\atlas_contact.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\atlas_contact.blade.php
+ - resources\views\website\atlas_thankyou.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\atlas_thankyou.blade.php
+ - resources\views\website\code_navigator.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\code_navigator.blade.php
+ - resources\views\website\code_navigator_app.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\code_navigator_app.blade.php
+ - resources\views\website\code_navigator_lm.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\code_navigator_lm.blade.php
+ - resources\views\website\codenavigator_detail.blade copy.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\codenavigator_detail.blade copy.php
+ - resources\views\website\codenavigator_detail.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\codenavigator_detail.blade.php
+ - resources\views\website\contact.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\contact.blade.php
+ - resources\views\website\continuity.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\continuity.blade.php
+ - resources\views\website\cost.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\cost.blade.php
+ - resources\views\website\customers.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\customers.blade.php
+ - resources\views\website\help.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\help.blade.php
+ - resources\views\website\home.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\home.blade.php
+ - resources\views\website\home.blade.php.bak-2026-04-09-1900 | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\home.blade.php.bak-2026-04-09-1900
+ - resources\views\website\innovation.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\innovation.blade.php
+ - resources\views\website\isg_awards.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\isg_awards.blade.php
+ - resources\views\website\layouts\includes\footer.blade copy.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\layouts\includes\footer.blade copy.php
+ - resources\views\website\layouts\includes\footer.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\layouts\includes\footer.blade.php
+ - resources\views\website\layouts\includes\header.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\layouts\includes\header.blade.php
+ - resources\views\website\layouts\includes\header_2026-02-27.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\layouts\includes\header_2026-02-27.blade.php
+ - resources\views\website\layouts\includes\headjs.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\layouts\includes\headjs.blade.php
+ - resources\views\website\layouts\includes\seotags.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\layouts\includes\seotags.blade.php
+ - resources\views\website\layouts\includes\seotags_01.05.2025.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\layouts\includes\seotags_01.05.2025.blade.php
+ - resources\views\website\layouts\main.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\layouts\main.blade.php
+ - resources\views\website\layouts1\includes\footer.blade copy.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\layouts1\includes\footer.blade copy.php
+ - resources\views\website\layouts1\includes\footer.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\layouts1\includes\footer.blade.php
+ - resources\views\website\layouts1\includes\headjs.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\layouts1\includes\headjs.blade.php
+ - resources\views\website\layouts1\includes\seotags.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\layouts1\includes\seotags.blade.php
+ - resources\views\website\layouts1\includes\seotags_01.05.2025.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\layouts1\includes\seotags_01.05.2025.blade.php
+ - resources\views\website\partners.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\partners.blade.php
+ - resources\views\website\partners_2026-03-24.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\partners_2026-03-24.blade.php
+ - resources\views\website\partners_epam.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\partners_epam.blade.php
+ - resources\views\website\partners_gft.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\partners_gft.blade.php
+ - resources\views\website\partners_microsoft.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\partners_microsoft.blade.php
+ - resources\views\website\privacy_policies.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\privacy_policies.blade.php
+ - resources\views\website\pro_services.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\pro_services.blade.php
+ - resources\views\website\product.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\product.blade.php
+ - resources\views\website\resources.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\resources.blade.php
+ - resources\views\website\team.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\team.blade.php
+ - resources\views\website\thankyou.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\thankyou.blade.php
+ - resources\views\website\videos.blade.php | C:\Users\paper\Downloads\cloudframe.com_2026-03-31\resources\views\website\videos.blade.php

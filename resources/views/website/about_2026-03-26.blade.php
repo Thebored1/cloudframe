@@ -16,7 +16,7 @@
 
         <!-- RIGHT: Image (Mobile me "Headquartered" aur "Culture" ke beech me) -->
         <div class="order-1 md:order-2 flex w-full justify-center self-center">
-            <img src="{{asset('website/assets/cloudframe2.webp')}}" alt="Company Building" class="shadow-lg md:w-[470px] w-full" />
+            <img src="{{asset('website/assets/CloudFrame2.webp')}}" alt="Company Building" class="shadow-lg md:w-[470px] w-full" />
         </div>
     </section>
 

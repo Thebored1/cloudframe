@@ -11,11 +11,15 @@
     @include('website.layouts.includes.headcss')
     @yield('css-links')
     @yield('css')
+    @yield('head-js')
 </head>
 
-<body class="h-full bg-slate-950 overflow-auto {{ request()->routeIs('home')? 'bg-lightBlue':'' }} {{ !request()->routeIs('singlePost')? 'text-slate-100 ':'' }}" style="background-color: rgb(2, 6, 23);">
+<body class="h-full bg-slate-950 overflow-auto {{ !request()->routeIs('singlePost')? 'text-slate-100 ':'' }}" style="background-color: rgb(2, 6, 23);">
 {{-- <body class="{{ request()->routeIs('home')? 'bg-lightBlue':'' }}"> --}}
-    @include('website.layouts.includes.header')
+    @if (!View::hasSection('hide_header'))
+        @include('website.layouts.includes.header')
+    @endif
+    @yield('breadcrumbs')
     
     <main>
         @if(auth()->check())
@@ -33,9 +37,11 @@
     </main>
     
     <!-- FOOTER =============================== -->
-    {{-- <footer> --}}
-        @include('website.layouts.includes.footer')
-    {{-- </footer> --}}
+    @if (!View::hasSection('hide_footer'))
+        {{-- <footer> --}}
+            @include('website.layouts.includes.footer')
+        {{-- </footer> --}}
+    @endif
 
     @include('website.layouts.includes.footjs')
     @yield('js-links')

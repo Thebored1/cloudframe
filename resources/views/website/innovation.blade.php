@@ -1,5 +1,17 @@
 @extends('website.layouts.main')
 
+@section('title', 'Innovate for the Future | CloudFrame')
+@section('meta_description', 'Modernize legacy applications to unlock innovation and future-ready architectures with CloudFrame.')
+@section('canonical', 'https://CloudFrame.com/innovation')
+@section('breadcrumbs')
+    @include('website.layouts.includes.breadcrumbs', [
+        'crumbs' => [
+            ['label' => 'Home', 'url' => route('home')],
+            ['label' => 'Innovation']
+        ]
+    ])
+@endsection
+
 @section('content')
 <div class="text-[#d9d9d9]">
     <section class="relative w-full pb-6 lg:pb-36 bg-[#f5f5f5]">
@@ -103,7 +115,7 @@
             </p> --}}
 
             <button class="mt-14 px-10 py-2 mb-10 border border-gray-800 rounded-full  font-[poppins] hover:bg-black hover:text-white transition">
-                <a href="https://calendly.com/cloudframe-introduction-mac-boyle/30min">
+                <a href="https://calendly.com/CloudFrame-introduction-mac-boyle/30min">
                     <p class="px-10">Arrange a Demo</p>
                 </a>
             </button>

@@ -5,7 +5,7 @@
         <!-- Logo Section -->
         <div class="flex flex-col items-left md:items-start text-left md:text-left">
             <a href="{{route('home')}}">
-                <img src="{{ asset('website/assets/Full+logo+blue black +(1).webp') }}" alt="Cloudframe Logo" class="!w-[180px] md:!w-[250px] py-6 mb-4">
+                <img src="{{ asset('website/assets/Full+logo+blue black +(1).webp') }}" alt="CloudFrame Logo" class="!w-[180px] md:!w-[250px] py-6 mb-4">
             </a>
             <p class="font-['Poppins'] text-base mb-5">© {{date('Y')}} CloudFrame. All rights reserved.</p>
         </div>

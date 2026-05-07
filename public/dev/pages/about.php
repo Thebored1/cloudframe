@@ -13,7 +13,7 @@
 
         <!-- RIGHT: Image (Mobile me "Headquartered" aur "Culture" ke beech me) -->
         <div class="order-1 md:order-2 flex w-full justify-center self-center">
-            <img src="./assets/cloudframe.webp" alt="Company Building" class="shadow-lg md:w-[470px] w-full" />
+            <img src="./assets/CloudFrame.webp" alt="Company Building" class="shadow-lg md:w-[470px] w-full" />
         </div>
     </section>
 

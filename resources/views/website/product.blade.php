@@ -1,11 +1,39 @@
 @extends('website.layouts.main')
 
 {{-- @section('headercolor', 'text-black-600') --}}
+@section('title', 'Mainframe Modernization Suite | CloudFrame Platform')
+@section('meta_description', 'The CloudFrame Modernization Suite combines Atlas and CodeNavigator to analyze, understand, and transform COBOL and mainframe applications into modern Java architectures.')
+@section('canonical', 'https://CloudFrame.com/products-2')
+@section('schema')
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Product",
+            "name": "CloudFrame Modernization Suite",
+            "brand": {
+                "@type": "Organization",
+                "name": "CloudFrame"
+            },
+            "url": "https://CloudFrame.com/products-2",
+            "description": "The CloudFrame Modernization Suite combines Atlas and CodeNavigator to analyze, understand, and transform COBOL and mainframe applications into modern Java architectures."
+        }
+    </script>
+@endsection
+
+@section('breadcrumbs')
+    @include('website.layouts.includes.breadcrumbs', [
+        'crumbs' => [
+            ['label' => 'Home', 'url' => route('home')],
+            ['label' => 'Modernization Suite']
+        ]
+    ])
+@endsection
+
 @section('content')
     <!-- Main Content -->
     <div class="bg-gray-100">
         <section class="bg-black pt-20 lg:pt-40 pb-20 text-white">
-            <h2 class="text-center text-3xl lg:text-5xl font-[Manrope] font-semibold ">Product</h2>
+            <h1 class="text-center text-3xl lg:text-5xl font-[Manrope] font-semibold">Unified Mainframe Modernization Suite</h1>
             <p class="mt-8 font-[Poppins] px-6 lg:px-40 xl:px-52"></p>
         </section>
         <section class="px-6 lg:px-14">
@@ -132,11 +160,19 @@
                 </p> --}}
 
                 <button class="px-10 py-2 border border-white rounded-full  font-[poppins] hover:bg-white hover:text-black transition">
-                    <a href="https://calendly.com/cloudframe-introduction-mac-boyle/30min">
+                    <a href="https://calendly.com/CloudFrame-introduction-mac-boyle/30min">
                         <p class="px-10">Arrange a Demo</p>
                     </a>
                 </button>
             </div>
         </section>
+        @include('website.layouts.includes.internal-links', [
+            'links' => [
+                ['label' => 'Atlas', 'url' => route('atlas')],
+                ['label' => 'CodeNavigator', 'url' => route('codeNavigatorDetail')],
+                ['label' => 'Home', 'url' => route('home')],
+                ['label' => 'Partners', 'url' => route('partners')]
+            ]
+        ])
     </div>
 @endsection

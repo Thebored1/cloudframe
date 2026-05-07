@@ -2,20 +2,30 @@
 
 @section('title', 'Atlas: Mainframe Application Understanding Platform | CloudFrame')
 @section('meta_description', 'Atlas analyzes COBOL and mainframe systems to generate automated documentation, dependency insights, and modernization intelligence—giving enterprises clarity before transformation.')
-
+@section('canonical', 'https://CloudFrame.com/atlas')
 @section('schema')
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org/",
-  "@type": "Product",
-  "name": "CloudFrame Atlas",
-  "description": "Atlas analyzes COBOL and mainframe systems to generate automated documentation, dependency insights, and modernization intelligence.",
-  "brand": {
-    "@type": "Brand",
-    "name": "CloudFrame"
-  }
-}
-</script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Product",
+            "name": "Atlas",
+            "brand": {
+                "@type": "Organization",
+                "name": "CloudFrame"
+            },
+            "url": "https://CloudFrame.com/atlas",
+            "description": "Atlas analyzes COBOL and mainframe systems to generate automated documentation, dependency insights, and modernization intelligence."
+        }
+    </script>
+@endsection
+
+@section('breadcrumbs')
+    @include('website.layouts.includes.breadcrumbs', [
+        'crumbs' => [
+            ['label' => 'Home', 'url' => route('home')],
+            ['label' => 'Atlas']
+        ]
+    ])
 @endsection
 
 @section('css')
@@ -167,7 +177,7 @@
             </div> --}}
 
             <!-- Hero content -->
-            <div class="container mx-auto px-6 lg:px-12 relative z-10">
+            <div class="site-container relative z-10">
                 {{-- <span class="text-xs uppercase tracking-[0.2em] text-blue-300/80 font-medium mt-8">CloudFrame | CodeNavigator</span> --}}
                 <span class="text-base tracking-[0.2em] font-medium mt-8">cloud<span class="text-primary">frame</span> | Atlas</span>
                 {{-- <h1 class="text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mt-8">
@@ -175,14 +185,14 @@
                     with <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Deterministic Precision</span>
                 </h1> --}}
                 <h1 class="text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mt-8">
-                    Atlas Knowledge & Documentation </br> for <span class="text-primary">Mainframe Modernization</span>
+                    Atlas Knowledge &amp; Documentation for </br> <span class="text-primary">Mainframe Modernization</span>
                 </h1>
                 <div class="max-w-lg mt-12">
                     <div class="grid sm:grid-cols-2 gap-8 text-center">
                         {{-- <a href="{{ route('codeNavigatorDetail') }}" class="px-8 py-4 bg-blue-600 hover:bg-blue-700 text-white rounded-md text-base font-semibold">Request Demo</a>
                         <a href="{{ route('contact') }}" class="px-8 py-4 border border-blue-400/50 text-blue-200 hover:bg-blue-950/30 rounded-md text-base font-semibold">Contact Sales</a> --}}
 
-                        <a href="https://calendly.com/jonathan-morris-cloudframe/30min" class="group flex justify-center items-center gap-2 px-8 py-4 bg-primary text-white font-semibold rounded-xl transition-all transform hover:scale-105 shadow-lg shadow-emerald-500/25">Schedule a Demo
+                        <a href="https://calendly.com/jonathan-morris-CloudFrame/30min" class="group flex justify-center items-center gap-2 px-8 py-4 bg-primary text-white font-semibold rounded-xl transition-all transform hover:scale-105 shadow-lg shadow-emerald-500/25">Schedule a Demo
                             <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                             </svg>
@@ -268,7 +278,7 @@
         </section> --}}
 
         <section class="py-20">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <h2 class="text-3xl lg:text-4xl font-bold text-center mb-12">
                     Understand Before You Modernize
                 </h2>
@@ -549,7 +559,7 @@
         </section> --}}
 
         <section class="py-20 border-t border-slate-800/50">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-6xl mx-auto">
                     <div class="flex justify-center mb-12">
                         <img src="{{ asset('website/assets/images/atlas_logo_2.webp') }}" alt="Atlas product logo" class="h-12 lg:h-16 w-auto" />
@@ -802,7 +812,7 @@
                     </div>
                 </div>
                 <div class="bg-white rounded-lg p-8 border border-slate-200">
-                    <h3 class="text-2xl lg:text-3xl mb-8 text-center tracking-tight">Atlas Architecture</h3><img src="{{ asset('website/assets/images/atlas_architecture.webp') }}" alt="Atlas Architecture Diagram" class="w-full rounded-lg">
+                    <h3 class="text-2xl lg:text-3xl mb-8 text-center tracking-tight">Atlas Architecture</h3><img src="{{ asset('website/assets/images/atlas_architecture.webp') }}" alt="Atlas platform interface showing automated documentation and application analysis for mainframe systems" class="w-full rounded-lg">
                 </div>
             </div>
         </section> --}}
@@ -907,7 +917,7 @@
             </div>
         </section> --}}
         <section class="py-8 text-white border-t border-slate-800/50">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-3xl mx-auto text-center space-y-8">
                     <h2 class="text-3xl lg:text-4xl font-bold">
                         Know Before You Go.
@@ -980,7 +990,7 @@
         </section> --}}
 
         <section class="py-20">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-6xl mx-auto space-y-16">
                     <h2 class="text-3xl lg:text-4xl text-center font-bold">
                         Why Choose Atlas?
@@ -1005,7 +1015,7 @@
                             </svg>
                         </div> --}}
                         <div class="rounded-xl h-64 overflow-hidden flex items-center justify-center">
-                            <img src="{{ asset('website/assets/images/Living_Knowledge_Graph.webp') }}" alt="">
+                            <img src="{{ asset('website/assets/images/Living_Knowledge_Graph.webp') }}" alt="Living knowledge graph view from Atlas">
                         </div>
                     </div>
                     <div class="grid lg:grid-cols-2 gap-12 items-center">
@@ -1018,7 +1028,7 @@
                             </svg>
                         </div> --}}
                         <div class="rounded-xl h-64 overflow-hidden flex items-center justify-center">
-                            <img src="{{ asset('website/assets/images/High-Level_Diagrams_(HLDs).webp') }}" alt="">
+                            <img src="{{ asset('website/assets/images/High-Level_Diagrams_(HLDs).webp') }}" alt="Atlas high-level diagrams (HLDs) output">
                         </div>
                         <div class="space-y-4">
                             <h3 class="text-2xl lg:text-2xl">
@@ -1045,7 +1055,7 @@
                             </svg>
                         </div> --}}
                         <div class="rounded-xl h-64 overflow-hidden flex items-center justify-center">
-                            <img src="{{ asset('website/assets/images/Business_Requirements_Documentation_(BRDs).webp') }}" alt="">
+                            <img src="{{ asset('website/assets/images/Business_Requirements_Documentation_(BRDs).webp') }}" alt="Atlas business requirements documentation (BRDs) output">
                         </div>
                     </div>
                     <div class="grid lg:grid-cols-2 gap-12 items-center">
@@ -1058,7 +1068,7 @@
                             </svg>
                         </div> --}}
                         <div class="rounded-xl h-64 overflow-hidden flex items-center justify-center">
-                            <img src="{{ asset('website/assets/images/Dependency_&_Impact_Analysis.webp') }}" alt="">
+                            <img src="{{ asset('website/assets/images/Dependency_&_Impact_Analysis.webp') }}" alt="Atlas dependency and impact analysis output">
                         </div>
                         <div class="space-y-4">
                             <h3 class="text-2xl lg:text-2xl">
@@ -1090,7 +1100,7 @@
                             </svg>
                         </div> --}}
                         <div class="rounded-xl h-64 overflow-hidden flex items-center justify-center">
-                            <img src="{{ asset('website/assets/images/AI-SME_Natural_Language_Interface.webp') }}" alt="">
+                            <img src="{{ asset('website/assets/images/AI-SME_Natural_Language_Interface.webp') }}" alt="Atlas AI-SME natural language interface">
                         </div>
                     </div>
                 </div>
@@ -1115,7 +1125,7 @@
         </section> --}}
 
         <section class="py-20">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-4xl mx-auto">
                     <div class="glass-card rounded-2xl p-12 border border-violet-500/20">
                         {{-- <div class="bg-white rounded-2xl p-12 shadow-sm border border-gray-200"> --}}
@@ -1234,7 +1244,7 @@
         </section> --}}
 
         <section class="py-20 border-t border-slate-800/50">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-6xl mx-auto">
                     <div class="text-center mb-16 space-y-3">
                         <h2 class="text-3xl lg:text-4xl font-bold tracking-tight">
@@ -1383,7 +1393,7 @@
         {{-- <section class="py-20 lg:py-28 px-4 bg-white">
             <div class="max-w-7xl mx-auto">
                 <h2 class="text-4xl lg:text-5xl mb-16 text-center tracking-tight">Resources</h2>
-                <div class="grid md:grid-cols-3 gap-8"><a href="https://www.cloudframe.com/website/assets/videos/Atlas%20Demo%20AI%20SME%201080p.mp4" target="_blank" rel="noopener noreferrer" class="bg-white rounded-lg overflow-hidden border border-slate-200 hover:border-blue-600/50 hover:shadow-lg transition-all group">
+                <div class="grid md:grid-cols-3 gap-8"><a href="https://www.CloudFrame.com/website/assets/videos/Atlas%20Demo%20AI%20SME%201080p.mp4" target="_blank" rel="noopener noreferrer" class="bg-white rounded-lg overflow-hidden border border-slate-200 hover:border-blue-600/50 hover:shadow-lg transition-all group">
                         <div class="aspect-video bg-slate-100 flex items-center justify-center relative"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-video w-16 h-16 text-slate-300">
                                 <path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"></path>
                                 <rect x="2" y="6" width="14" height="12" rx="2"></rect>
@@ -1397,7 +1407,7 @@
                         <div class="p-6"><span class="text-xs text-blue-600 uppercase tracking-wider font-medium">Video</span>
                             <h3 class="text-xl mt-2 text-slate-900 group-hover:text-blue-600 transition-colors">Subject Matter Expert</h3>
                         </div>
-                    </a><a href="https://www.cloudframe.com/website/assets/videos/Atlas%20Demo%20BRD%201080P.mp4" target="_blank" rel="noopener noreferrer" class="bg-white rounded-lg overflow-hidden border border-slate-200 hover:border-blue-600/50 hover:shadow-lg transition-all group">
+                    </a><a href="https://www.CloudFrame.com/website/assets/videos/Atlas%20Demo%20BRD%201080P.mp4" target="_blank" rel="noopener noreferrer" class="bg-white rounded-lg overflow-hidden border border-slate-200 hover:border-blue-600/50 hover:shadow-lg transition-all group">
                         <div class="aspect-video bg-slate-100 flex items-center justify-center relative"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-video w-16 h-16 text-slate-300">
                                 <path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"></path>
                                 <rect x="2" y="6" width="14" height="12" rx="2"></rect>
@@ -1411,7 +1421,7 @@
                         <div class="p-6"><span class="text-xs text-blue-600 uppercase tracking-wider font-medium">Video</span>
                             <h3 class="text-xl mt-2 text-slate-900 group-hover:text-blue-600 transition-colors">Business Requirements Documentation</h3>
                         </div>
-                    </a><a href="https://www.cloudframe.com/website/assets/videos/ATLAS%20looping%20demo%201080p%201.mp4" target="_blank" rel="noopener noreferrer" class="bg-white rounded-lg overflow-hidden border border-slate-200 hover:border-blue-600/50 hover:shadow-lg transition-all group">
+                    </a><a href="https://www.CloudFrame.com/website/assets/videos/ATLAS%20looping%20demo%201080p%201.mp4" target="_blank" rel="noopener noreferrer" class="bg-white rounded-lg overflow-hidden border border-slate-200 hover:border-blue-600/50 hover:shadow-lg transition-all group">
                         <div class="aspect-video bg-slate-100 flex items-center justify-center relative"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-video w-16 h-16 text-slate-300">
                                 <path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"></path>
                                 <rect x="2" y="6" width="14" height="12" rx="2"></rect>
@@ -1430,7 +1440,7 @@
         </section> --}}
 
         <section class="py-20 border-t border-slate-800/50">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-6xl mx-auto">
                     <h2 class="text-3xl lg:text-4xl font-bold text-center mb-12">
                         Resources
@@ -1535,7 +1545,7 @@
         </section> --}}
 
         <section class="py-20 text-white border-t border-slate-800/50">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-3xl mx-auto text-center space-y-8">
                     <h2 class="text-3xl lg:text-4xl font-bold">
                         Accelerate Application Understanding </br> with Atlas
@@ -1545,7 +1555,7 @@
                     </p>
                     <div class="max-w-lg mx-auto mt-14">
                         <div class="grid sm:grid-cols-2 gap-8 text-center">
-                            <a href="https://calendly.com/jonathan-morris-cloudframe/30min" class="group flex justify-center items-center gap-2 px-8 py-4 bg-primary text-white font-semibold rounded-xl transition-all transform hover:scale-105 shadow-lg shadow-emerald-500/25">Schedule Demo
+                            <a href="https://calendly.com/jonathan-morris-CloudFrame/30min" class="group flex justify-center items-center gap-2 px-8 py-4 bg-primary text-white font-semibold rounded-xl transition-all transform hover:scale-105 shadow-lg shadow-emerald-500/25">Schedule Demo
                                 <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                                 </svg>
@@ -1562,6 +1572,15 @@
             </div>
         </section>
     </div>
+    @include('website.layouts.includes.internal-links', [
+        'links' => [
+            ['label' => 'CodeNavigator', 'url' => route('codeNavigatorDetail')],
+            ['label' => 'Modernization Suite', 'url' => route('product')],
+            ['label' => 'Partners', 'url' => route('partners')],
+            ['label' => 'About Us', 'url' => route('about')],
+            ['label' => 'Home', 'url' => route('home')]
+        ]
+    ])
 @endsection
 
 @section('js')

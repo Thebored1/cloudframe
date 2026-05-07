@@ -245,7 +245,7 @@
                 Sandbox CodeNavigator either online or at your location, using either our demo code or your own mainframe artifacts. Take it for a free test drive, kick the tires, even keep the code you convert. We’re that confident you’ll choose us as your modernization partner. Once you understand what we can do, you’ll understand why.
             </p>
             <div class="text-center mt-10">
-                <a href="https://calendly.com/cloudframe-introduction-mac-boyle/30min" class="border border-gray-600 px-10 py-2 lg:px-20 rounded-full text-base font-['Poppins'] text-black-600s hover:bg-black hover:text-white transition">Arrange a Demo</a>
+                <a href="https://calendly.com/CloudFrame-introduction-mac-boyle/30min" class="border border-gray-600 px-10 py-2 lg:px-20 rounded-full text-base font-['Poppins'] text-black-600s hover:bg-black hover:text-white transition">Arrange a Demo</a>
             </div>
         </div>
     </section>

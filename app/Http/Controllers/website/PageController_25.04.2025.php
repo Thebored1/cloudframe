@@ -196,13 +196,13 @@ class PageController extends Controller
         if($resArr['score'] < 0.5){
             return redirect()->back()->with('error', 'Captcha verification failed!');
         }
-        // if($resArr['hostname'] != "cloudframe.com"){
+        // if($resArr['hostname'] != "CloudFrame.com"){
         //     return redirect()->back()->with('error', 'Captcha verification failed!');
         // }
     
         try {
-            // Receiver Email: mac.boyle@cloudframe.com
-            Mail::to('mac.boyle@cloudframe.com')->send(new TestMail($request->all()));
+            // Receiver Email: mac.boyle@CloudFrame.com
+            Mail::to('mac.boyle@CloudFrame.com')->send(new TestMail($request->all()));
         } catch(\Exception $e){
             return redirect()->back()->with('error', 'There is some error generated.'.$e->getMessage());
         }

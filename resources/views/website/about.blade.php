@@ -1,19 +1,27 @@
 @extends('website.layouts.main')
 
-@section('title', 'Information About CloudFrame | Mainframe Modernization Leaders')
-@section('meta_description', 'Learn about CloudFrame’s mission to make mainframe modernization deterministic, error-free, and scalable.')
-
+@section('title', 'CloudFrame |  Mainframe Modernization Experts')
+@section('meta_description', 'CloudFrame is a leader in mainframe modernization, helping enterprises transform COBOL applications into modern, functionally equivalent, cloud-ready Java with precision, speed, and reduced risk.')
+@section('canonical', 'https://CloudFrame.com/about')
 @section('schema')
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "CloudFrame",
-  "url": "{{ url('/') }}",
-  "logo": "{{ asset('website/assets/images/full_logo_blue_white.webp') }}",
-  "description": "CloudFrame is a software-driven mainframe modernization company delivering deterministic COBOL transformation at enterprise scale."
-}
-</script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "CloudFrame",
+            "url": "https://CloudFrame.com/",
+            "logo": "https://CloudFrame.com/website/assets/CF-Logo-White-Blue%20(2).webp"
+        }
+    </script>
+@endsection
+
+@section('breadcrumbs')
+    @include('website.layouts.includes.breadcrumbs', [
+        'crumbs' => [
+            ['label' => 'Home', 'url' => route('home')],
+            ['label' => 'About Us']
+        ]
+    ])
 @endsection
 
 @section('css')
@@ -85,10 +93,10 @@
             <div class="absolute top-0 right-0 w-full h-full" style="background-color: black; opacity: 0.2"></div>
 
             <!-- Hero content -->
-            <div class="container mx-auto px-6 lg:px-12 relative z-10">
+            <div class="site-container relative z-10">
                 <span class="text-base tracking-[0.2em] font-medium mt-8">cloud<span class="text-primary">frame</span> | About</span>
                 <h1 class="text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mt-8 mb-4">
-                    Leadership in Automated <span class="text-primary">Mainframe Modernization</span>
+                    About <span class="text-primary">CloudFrame</span>
                 </h1>
                 <p class="text-base md:text-xl text-slate-300 leading-relaxed">
                     Founded in 2017 and headquartered in New Jersey, U.S., CloudFrame is a software-driven mainframe modernization company delivering deterministic COBOL transformation at enterprise scale. Its unified platform combines Atlas™ for deep application intelligence and documentation with CodeNavigator® for model-driven transformation of COBOL into maintainable, cloud-ready Java. CloudFrame emphasizes functional equivalence, numeric precision, and governance to ensure predictable, auditable modernization outcomes across cloud, hybrid, or on-premises environments—without vendor lock-in. Trusted by F500 leaders and a vast network of global systems integrators, CloudFrame is the proven path for mainframe application transformation—enabling enterprises to modernize with velocity and confidence.
@@ -621,7 +629,7 @@
                         <p class="text-lg font-light mt-2">Head of Product and Engineering</p>
                     </div>
                     <div class="team-member">
-                        <img class="w-full" src="{{ asset('website/assets/team/YuliaWS3.webp') }}" alt="Mohamed Uvais">
+                        <img class="w-full" src="{{ asset('website/assets/team/YuliaWS3.webp') }}" alt="Yulia Zimmermann">
                         <div class="flex justify-between mt-4">
                             <h6 class="text-2xl font-medium">Yulia Zimmermann</h6>
                             <a href="https://www.linkedin.com/in/yulia-zimmermann-80201580/" target="_blank"><img src="{{ asset('website/assets/linkedIn-icon.svg') }}" alt="Linkedin Icon"></a>
@@ -629,7 +637,7 @@
                         <p class="text-lg font-light mt-2">Director of Partnerships</p>
                     </div>
                     <div class="team-member">
-                        <img class="w-full" src="{{ asset('website/assets/team/JohnWinquistWS.webp') }}" alt="Mohamed Uvais">
+                        <img class="w-full" src="{{ asset('website/assets/team/JohnWinquistWS.webp') }}" alt="John Winquist">
                         <div class="flex justify-between mt-4">
                             <h6 class="text-2xl font-medium">John Winquist</h6>
                             <a href="#" target="_blank"><img src="{{ asset('website/assets/linkedIn-icon.svg') }}" alt="Linkedin Icon"></a>
@@ -660,7 +668,7 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 px-4 lg:px-20">
                     <div class="group">
                         <div class="relative overflow-hidden rounded-xl bg-[#0d1d35] aspect-square mb-6 border border-blue-900/30">
-                            <img class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-105" src="{{ asset('website/assets/team/VenkatWS.webp') }}" alt="Venkat Pillay - CloudFrame leadership team driving COBOL modernization">
+                            <img class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-105" src="{{ asset('website/assets/team/VenkatWS.webp') }}" alt="Venkat Pillay">
                         </div>
                         <div class="flex justify-between items-start">
                             <div class="pr-4">
@@ -676,7 +684,7 @@
                     </div>
                     <div class="group">
                         <div class="relative overflow-hidden rounded-xl bg-[#0d1d35] aspect-square mb-6 border border-blue-900/30">
-                            <img class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-105" src="{{ asset('website/assets/team/RoseannWS.webp') }}" alt="Roseann Palmieri - CloudFrame leadership team driving COBOL modernization">
+                            <img class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-105" src="{{ asset('website/assets/team/RoseannWS.webp') }}" alt="Roseann Palmieri">
                         </div>
                         <div class="flex justify-between items-start">
                             <div class="pr-4">
@@ -692,7 +700,7 @@
                     </div>
                     <div class="group">
                         <div class="relative overflow-hidden rounded-xl bg-[#0d1d35] aspect-square mb-6 border border-blue-900/30">
-                            <img class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-105" src="{{ asset('website/assets/team/HansWS.webp') }}" alt="Hans Otharsson - CloudFrame leadership team driving COBOL modernization">
+                            <img class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-105" src="{{ asset('website/assets/team/HansWS.webp') }}" alt="Hans Otharsson">
                         </div>
                         <div class="flex justify-between items-start">
                             <div class="pr-4">
@@ -708,7 +716,7 @@
                     </div>
                     <div class="group">
                         <div class="relative overflow-hidden rounded-xl bg-[#0d1d35] aspect-square mb-6 border border-blue-900/30">
-                            <img class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-105" src="{{ asset('website/assets/team/BalajiWS.webp') }}" alt="Balaji Swaminathan - CloudFrame leadership team driving COBOL modernization">
+                            <img class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-105" src="{{ asset('website/assets/team/BalajiWS.webp') }}" alt="Balaji Swaminathan">
                         </div>
                         <div class="flex justify-between items-start">
                             <div class="pr-4">
@@ -724,7 +732,7 @@
                     </div>
                     <div class="group">
                         <div class="relative overflow-hidden rounded-xl bg-[#0d1d35] aspect-square mb-6 border border-blue-900/30">
-                            <img class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-105" src="{{ asset('website/assets/team/JonathanWS.webp') }}" alt="Jonathan Morris - CloudFrame leadership team driving COBOL modernization">
+                            <img class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-105" src="{{ asset('website/assets/team/JonathanWS.webp') }}" alt="Jonathan Morris">
                         </div>
                         <div class="flex justify-between items-start">
                             <div class="pr-4">
@@ -740,7 +748,7 @@
                     </div>
                     <div class="group">
                         <div class="relative overflow-hidden rounded-xl bg-[#0d1d35] aspect-square mb-6 border border-blue-900/30">
-                            <img class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-105" src="{{ asset('website/assets/team/UvaisWS3.webp') }}" alt="Mohamed Uvais - CloudFrame leadership team driving COBOL modernization">
+                            <img class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-105" src="{{ asset('website/assets/team/UvaisWS3.webp') }}" alt="Mohamed Uvais">
                         </div>
                         <div class="flex justify-between items-start">
                             <div class="pr-4">
@@ -772,7 +780,7 @@
                     </div> --}}
                     <div class="group">
                         <div class="relative overflow-hidden rounded-xl bg-[#0d1d35] aspect-square mb-6 border border-blue-900/30">
-                            <img class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-105" src="{{ asset('website/assets/team/JohnWinquistWS.webp') }}" alt="John Winquist - CloudFrame leadership team driving COBOL modernization">
+                            <img class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-105" src="{{ asset('website/assets/team/JohnWinquistWS.webp') }}" alt="John Winquist">
                         </div>
                         <div class="flex justify-between items-start">
                             <div class="pr-4">
@@ -891,7 +899,7 @@
             </div>
         </section> --}}
         <section class="py-20 text-white border-t border-slate-800/50">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-3xl mx-auto text-center space-y-8">
                     <h2 class="text-3xl lg:text-4xl font-bold text-primary">
                         Your Modernization. Your Way.
@@ -922,6 +930,14 @@
             </div>
         </section>
     </div>
+    @include('website.layouts.includes.internal-links', [
+        'links' => [
+            ['label' => 'Atlas', 'url' => route('atlas')],
+            ['label' => 'CodeNavigator', 'url' => route('codeNavigatorDetail')],
+            ['label' => 'Modernization Suite', 'url' => route('product')],
+            ['label' => 'Partners', 'url' => route('partners')]
+        ]
+    ])
 @endsection
 
 @section('js')

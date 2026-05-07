@@ -52,7 +52,7 @@
                     <a href="{{ route('about') }}" class="text-slate-300 hover:text-white text-sm font-medium {{ request()->routeIs('about') ? 'underline' : '' }}">About Us</a>
                     <a href="{{ route('team') }}" class="text-slate-300 hover:text-white text-sm font-medium {{ request()->routeIs('team') ? 'underline' : '' }}">Team</a>
                     <a href="{{ route('codeNavigatorDetail') }}" class="hidden sm:inline-flex text-sm font-medium text-cyan-400 hover:text-cyan-300">Product Tour</a>
-                    <a href="https://calendly.com/jonathan-morris-cloudframe/30min" class="px-4 py-2 bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-400 hover:to-cyan-400 text-white text-sm font-semibold rounded-lg transition-all transform hover:scale-105">Schedule Demo</a>
+                    <a href="https://calendly.com/jonathan-morris-CloudFrame/30min" class="px-4 py-2 bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-400 hover:to-cyan-400 text-white text-sm font-semibold rounded-lg transition-all transform hover:scale-105">Schedule Demo</a>
                 </div>
             </div>
 
@@ -66,7 +66,7 @@
                 <a href="{{ route('about') }}" class="menu-item block text-slate-300 hover:text-white text-base font-medium">About Us</a>
                 <a href="{{ route('team') }}" class="menu-item block text-slate-300 hover:text-white text-base font-medium">Team</a>
                 <a href="{{ route('codeNavigatorDetail') }}" class="menu-item block text-cyan-400 hover:text-cyan-300 text-base font-medium">Product Tour</a>
-                <a href="https://calendly.com/jonathan-morris-cloudframe/30min" class="menu-item block px-4 py-2 mt-2 bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-400 hover:to-cyan-400 text-white text-base font-semibold rounded-lg transform hover:scale-105">Schedule Demo</a>
+                <a href="https://calendly.com/jonathan-morris-CloudFrame/30min" class="menu-item block px-4 py-2 mt-2 bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-400 hover:to-cyan-400 text-white text-base font-semibold rounded-lg transform hover:scale-105">Schedule Demo</a>
             </div>
         </div>
     </nav>

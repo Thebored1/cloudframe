@@ -1,5 +1,33 @@
 @extends('website.layouts.main')
 
+@section('title', 'CloudFrame Partner Ecosystem | Mainframe Modernization')
+@section('meta_description', 'CloudFrame partners with system integrators and technology providers to deliver enterprise mainframe modernization and COBOL transformation solutions.')
+@section('canonical', 'https://CloudFrame.com/partners')
+@section('schema')
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "CloudFrame Partner Ecosystem",
+            "url": "https://CloudFrame.com/partners",
+            "parentOrganization": {
+                "@type": "Organization",
+                "name": "CloudFrame",
+                "url": "https://CloudFrame.com/"
+            }
+        }
+    </script>
+@endsection
+
+@section('breadcrumbs')
+    @include('website.layouts.includes.breadcrumbs', [
+        'crumbs' => [
+            ['label' => 'Home', 'url' => route('home')],
+            ['label' => 'Partners']
+        ]
+    ])
+@endsection
+
 @section('css')
     <style>
         @keyframes float {
@@ -106,7 +134,7 @@
             </div>
 
             <!-- Hero content -->
-            <div class="container mx-auto px-6 lg:px-12 relative z-10">
+            <div class="site-container relative z-10">
                 {{-- <span class="text-xs uppercase tracking-[0.2em] text-blue-300/80 font-medium mt-8">CloudFrame | CodeNavigator</span> --}}
                 <span class="text-base tracking-[0.2em] font-medium mt-8">cloud<span class="text-primary">frame</span> | Partners</span>
                 {{-- <h1 class="text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mt-8">
@@ -114,7 +142,7 @@
                 with <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Deterministic Precision</span>
             </h1> --}}
                 <h1 class="text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mt-8 mb-4">
-                    Accelerate Mainframe Modernization at <span class="text-primary">Scale</span>
+                    CloudFrame <span class="text-primary">Partners</span>
                 </h1>
                 <p class="text-base md:text-xl text-slate-300 leading-relaxed">CloudFrame partners with the world's leading System Integrators and Cloud Providers to deliver deterministic COBOL-to-Java transformation — with velocity, precision, and zero vendor lock-in.</p>
                 <div class="max-w-lg mt-12">
@@ -127,7 +155,7 @@
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                             </svg>
                         </a>
-                        <a href="https://calendly.com/jonathan-morris-cloudframe/30min" class="group flex justify-center items-center gap-2 px-8 py-4 glass-card hover:bg-slate-800/80 text-white font-semibold rounded-xl transition-all">
+                        <a href="https://calendly.com/jonathan-morris-CloudFrame/30min" class="group flex justify-center items-center gap-2 px-8 py-4 glass-card hover:bg-slate-800/80 text-white font-semibold rounded-xl transition-all">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-primary lucide lucide-calendar h-5 w-5">
                                 <path d="M8 2v4"></path>
                                 <path d="M16 2v4"></path>
@@ -146,11 +174,11 @@
             </div>
             <div class="relative z-10 max-w-6xl mx-auto px-6 py-20">
                 <div class="text-white text-lg mb-12"><span class="text-gray-300">cloud</span><span class="text-blue-500">frame</span><span class="text-gray-300"> | Partners</span></div>
-                <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                <h2 class="text-5xl md:text-7xl font-bold mb-6">
                     <div class="text-white">Accelerate Mainframe</div>
                     <div class="text-white">Modernization at</div>
                     <div class="text-blue-500">Scale</div>
-                </h1>
+                </h2>
                 <p class="text-xl text-gray-300 max-w-3xl mb-10 leading-relaxed">CloudFrame partners with the world's leading System Integrators and Cloud Providers to deliver deterministic COBOL-to-Java transformation — with velocity, precision, and zero vendor lock-in.</p>
                 <div class="flex flex-col sm:flex-row gap-4"><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-10 has-[&gt;svg]:px-4 bg-blue-600 hover:bg-blue-700 text-white px-8 py-6 text-lg rounded-lg">Become a Partner<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-2 w-5 h-5">
                             <path d="M5 12h14"></path>
@@ -173,14 +201,7 @@
                         <p>Our partner ecosystem combines deep mainframe expertise with cloud-native architecture to deliver modernization outcomes that meet business demand and deliver immediate value, velocity and scale.</p>
                     </div>
                 </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                    <div class="glass-card rounded-2xl p-8 border border-violet-500/20 text-center">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap w-12 h-12 mx-auto mb-4 text-blue-600">
-                            <path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path>
-                        </svg>
-                        <div class="text-4xl font-bold mb-2">10M+</div>
-                        <div class="text-base text-slate-400 leading-relaxed">MIPS Moved Off Mainframe</div>
-                    </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                     <div class="glass-card rounded-2xl p-8 border border-violet-500/20 text-center">
                         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target w-12 h-12 mx-auto mb-4 text-blue-600">
                             <circle cx="12" cy="12" r="10"></circle>
@@ -224,33 +245,33 @@
 
                     <div class="marquee-container">
                         <div class="marquee-track scroll-left">
-                            <div class="logo-card"><img src="{{ asset('website/assets/epam.webp') }}" alt="EPAM"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/New Era logo.webp') }}" alt="New Era"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/microsoft logo.webp') }}" alt="Microsoft"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/GFT LOGO.webp') }}" alt="GFT"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/EvolvingSolutions_Black.webp') }}" alt="Evolving Solutions"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/Tech_Mahindra_New_Logo.svg.webp') }}" alt="Tech mahindra"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/TCS_NewLogo_Final_CMYK.webp') }}" alt="TCS"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/kyndril.webp') }}" alt="kyndril"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/epam.webp') }}" alt="EPAM"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/New Era logo.webp') }}" alt="New Era"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/microsoft logo.webp') }}" alt="Microsoft"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/GFT LOGO.webp') }}" alt="GFT"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/epam.webp') }}" alt="CloudFrame partner ecosystem logo - EPAM"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/New Era logo.webp') }}" alt="CloudFrame partner ecosystem logo - New Era"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/microsoft logo.webp') }}" alt="CloudFrame partner ecosystem logo - Microsoft"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/partners/GFT-Technologies_Logo_rgb_1.png') }}" alt="CloudFrame partner ecosystem logo - GFT"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/EvolvingSolutions_Black.webp') }}" alt="CloudFrame partner ecosystem logo - Evolving Solutions"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/Tech_Mahindra_New_Logo.svg.webp') }}" alt="CloudFrame partner ecosystem logo - Tech Mahindra"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/TCS_NewLogo_Final_CMYK.webp') }}" alt="CloudFrame partner ecosystem logo - TCS"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/kyndril.webp') }}" alt="CloudFrame partner ecosystem logo - Kyndryl"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/epam.webp') }}" alt="CloudFrame partner ecosystem logo - EPAM"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/New Era logo.webp') }}" alt="CloudFrame partner ecosystem logo - New Era"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/microsoft logo.webp') }}" alt="CloudFrame partner ecosystem logo - Microsoft"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/partners/GFT-Technologies_Logo_rgb_1.png') }}" alt="CloudFrame partner ecosystem logo - GFT"></div>
                         </div>
                     </div>
 
                     <div class="marquee-container">
                         <div class="marquee-track scroll-right">
-                            <div class="logo-card"><img src="{{ asset('website/assets/azure.webp') }}" alt="Azure"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/Amazon_Web_Services_Logo-kl.webp') }}" alt="AWS"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/googlecloud.webp') }}" alt="Google Cloud"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/IBM_logo.svg.webp') }}" alt="IBM"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/version_1.webp') }}" alt="Version 1"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/infosys.webp') }}" alt="Infosys"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/azure.webp') }}" alt="Azure"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/Amazon_Web_Services_Logo-kl.webp') }}" alt="AWS"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/googlecloud.webp') }}" alt="Google Cloud"></div>
-                            <div class="logo-card"><img src="{{ asset('website/assets/IBM_logo.svg.webp') }}" alt="IBM"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/azure.webp') }}" alt="CloudFrame partner ecosystem logo - Azure"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/Amazon_Web_Services_Logo-kl.webp') }}" alt="CloudFrame partner ecosystem logo - AWS"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/googlecloud.webp') }}" alt="CloudFrame partner ecosystem logo - Google Cloud"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/IBM_logo.svg.webp') }}" alt="CloudFrame partner ecosystem logo - IBM"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/version_1.webp') }}" alt="CloudFrame partner ecosystem logo - Version 1"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/infosys.webp') }}" alt="CloudFrame partner ecosystem logo - Infosys"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/azure.webp') }}" alt="CloudFrame partner ecosystem logo - Azure"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/Amazon_Web_Services_Logo-kl.webp') }}" alt="CloudFrame partner ecosystem logo - AWS"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/googlecloud.webp') }}" alt="CloudFrame partner ecosystem logo - Google Cloud"></div>
+                            <div class="logo-card"><img src="{{ asset('website/assets/IBM_logo.svg.webp') }}" alt="CloudFrame partner ecosystem logo - IBM"></div>
                         </div>
                     </div>
 
@@ -351,52 +372,52 @@
                     <div class="relative flex overflow-x-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-128px),transparent_100%)]">
                         <div class="animate-marquee-right flex min-w-full shrink-0 items-center gap-6 py-4">
                             @for ($i = 0; $i < 2; $i++)
-                                <div class="flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-xl transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/epam.webp') }}" alt="EPAM" class="max-h-full w-auto object-contain">
+                                <div class="partner-logo-card flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-xl transition-transform hover:scale-105">
+                                    <img src="{{ asset('website/assets/epam.webp') }}" alt="CloudFrame partner ecosystem logo - EPAM" class="partner-logo-img max-h-full w-auto object-contain" onerror="var card=this.closest('.partner-logo-card'); if(card){card.style.display='none';}">
                                 </div>
-                                <div class="flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/New Era logo.webp') }}" alt="New Era" class="max-h-full w-auto object-contain">
+                                <div class="partner-logo-card flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
+                                    <img src="{{ asset('website/assets/New Era logo.webp') }}" alt="CloudFrame partner ecosystem logo - New Era" class="partner-logo-img max-h-full w-auto object-contain" onerror="var card=this.closest('.partner-logo-card'); if(card){card.style.display='none';}">
                                 </div>
-                                <div class="flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/microsoft logo.webp') }}" alt="Microsoft" class="max-h-full w-auto object-contain">
+                                <div class="partner-logo-card flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
+                                    <img src="{{ asset('website/assets/microsoft logo.webp') }}" alt="CloudFrame partner ecosystem logo - Microsoft" class="partner-logo-img max-h-full w-auto object-contain" onerror="var card=this.closest('.partner-logo-card'); if(card){card.style.display='none';}">
                                 </div>
-                                <div class="flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/GFT LOGO.webp') }}" alt="GFT" class="max-h-full w-auto object-contain">
+                                <div class="partner-logo-card flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-4 backdrop-blur-sm transition-transform hover:scale-105">
+                                    <img src="{{ asset('website/assets/partners/GFT-Technologies_Logo_rgb_1.png') }}" alt="CloudFrame partner ecosystem logo - GFT" class="partner-logo-img max-h-full w-full object-contain scale-110" onerror="var card=this.closest('.partner-logo-card'); if(card){card.style.display='none';}">
                                 </div>
-                                <div class="flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/EvolvingSolutions_Black.webp') }}" alt="Evolving Solutions" class="max-h-full w-auto object-contain">
+                                <div class="partner-logo-card flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
+                                    <img src="{{ asset('website/assets/EvolvingSolutions_Black.webp') }}" alt="CloudFrame partner ecosystem logo - Evolving Solutions" class="partner-logo-img max-h-full w-auto object-contain" onerror="var card=this.closest('.partner-logo-card'); if(card){card.style.display='none';}">
                                 </div>
-                                <div class="flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/Tech_Mahindra_New_Logo.svg.webp') }}" alt="Tech Mahindra" class="max-h-full w-auto object-contain">
+                                <div class="partner-logo-card flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
+                                    <img src="{{ asset('website/assets/Tech_Mahindra_New_Logo.svg.webp') }}" alt="CloudFrame partner ecosystem logo - Tech Mahindra" class="partner-logo-img max-h-full w-auto object-contain" onerror="var card=this.closest('.partner-logo-card'); if(card){card.style.display='none';}">
                                 </div>
-                                <div class="flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/TCS_NewLogo_Final_CMYK.webp') }}" alt="TCS" class="max-h-full w-auto object-contain">
+                                <div class="partner-logo-card flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
+                                    <img src="{{ asset('website/assets/TCS_NewLogo_Final_CMYK.webp') }}" alt="CloudFrame partner ecosystem logo - TCS" class="partner-logo-img max-h-full w-auto object-contain" onerror="var card=this.closest('.partner-logo-card'); if(card){card.style.display='none';}">
                                 </div>
-                                <div class="flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/kyndril.webp') }}" alt="kyndril" class="max-h-full w-auto object-contain">
+                                <div class="partner-logo-card flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
+                                    <img src="{{ asset('website/assets/kyndril.webp') }}" alt="CloudFrame partner ecosystem logo - Kyndryl" class="partner-logo-img max-h-full w-auto object-contain" onerror="var card=this.closest('.partner-logo-card'); if(card){card.style.display='none';}">
                                 </div>
-                                <div class="flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/version_1.webp') }}" alt="version 1" class="max-h-full w-auto object-contain">
+                                <div class="partner-logo-card flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
+                                    <img src="{{ asset('website/assets/version_1.webp') }}" alt="CloudFrame partner ecosystem logo - Version 1" class="partner-logo-img max-h-full w-auto object-contain" onerror="var card=this.closest('.partner-logo-card'); if(card){card.style.display='none';}">
                                 </div>
-                                <div class="flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/infosys.webp') }}" alt="infosys" class="max-h-full w-auto object-contain">
+                                <div class="partner-logo-card flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
+                                    <img src="{{ asset('website/assets/infosys.webp') }}" alt="CloudFrame partner ecosystem logo - Infosys" class="partner-logo-img max-h-full w-auto object-contain" onerror="var card=this.closest('.partner-logo-card'); if(card){card.style.display='none';}">
                                 </div>
                         {{-- </div>
                     </div>
 
                     <div class="relative flex overflow-x-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-128px),transparent_100%)]">
                         <div class="animate-marquee-left flex min-w-full shrink-0 items-center gap-6 py-4"> --}}
-                                <div class="flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/azure.webp') }}" alt="Azure" class="max-h-20 w-auto object-contain">
+                                <div class="partner-logo-card flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
+                                    <img src="{{ asset('website/assets/azure.webp') }}" alt="CloudFrame partner ecosystem logo - Azure" class="partner-logo-img max-h-20 w-auto object-contain" onerror="var card=this.closest('.partner-logo-card'); if(card){card.style.display='none';}">
                                 </div>
-                                <div class="flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/Amazon_Web_Services_Logo-kl.webp') }}" alt="AWS" class="max-h-20 w-auto object-contain">
+                                <div class="partner-logo-card flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-2 backdrop-blur-sm transition-transform hover:scale-105">
+                                    <img src="{{ asset('website/assets/Amazon_Web_Services_Logo-kl.webp') }}" alt="CloudFrame partner ecosystem logo - AWS" class="partner-logo-img max-h-20 w-auto object-contain" onerror="var card=this.closest('.partner-logo-card'); if(card){card.style.display='none';}">
                                 </div>
-                                <div class="flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/googlecloud.webp') }}" alt="Google Cloud" class="max-h-20 w-auto object-contain">
+                                <div class="partner-logo-card flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
+                                    <img src="{{ asset('website/assets/googlecloud.webp') }}" alt="CloudFrame partner ecosystem logo - Google Cloud" class="partner-logo-img max-h-20 w-auto object-contain" onerror="var card=this.closest('.partner-logo-card'); if(card){card.style.display='none';}">
                                 </div>
-                                <div class="flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/IBM_logo.svg.webp') }}" alt="IBM" class="max-h-full w-auto object-contain">
+                                <div class="partner-logo-card flex h-24 w-52 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-[ghostwhite] p-6 backdrop-blur-sm transition-transform hover:scale-105">
+                                    <img src="{{ asset('website/assets/IBM_logo.svg.webp') }}" alt="CloudFrame partner ecosystem logo - IBM" class="partner-logo-img max-h-full w-auto object-contain" onerror="var card=this.closest('.partner-logo-card'); if(card){card.style.display='none';}">
                                 </div>
                             @endfor
                         </div>
@@ -404,7 +425,7 @@
                 </div>
             </div>
         </section>
-        
+
         @if(0==1)
             <section class="py-20 border-y border-slate-800/50 overflow-hidden">
                 <div class="max-w-6xl mx-auto px-6">
@@ -418,34 +439,34 @@
                         <div class="relative flex overflow-x-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-128px),transparent_100%)]">
                             <div class="animate-marquee-left flex min-w-full shrink-0 items-center gap-6 py-4">
                                 <div class="flex h-32 w-64 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-xl transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/epam.webp') }}" alt="EPAM" class="max-h-full w-auto object-contain">
+                                    <img src="{{ asset('website/assets/epam.webp') }}" alt="CloudFrame partner ecosystem logo - EPAM" class="max-h-full w-auto object-contain">
                                 </div>
                                 <div class="flex h-32 w-64 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/New Era logo.webp') }}" alt="New Era" class="max-h-full w-auto object-contain">
+                                    <img src="{{ asset('website/assets/New Era logo.webp') }}" alt="CloudFrame partner ecosystem logo - New Era" class="max-h-full w-auto object-contain">
                                 </div>
                                 <div class="flex h-32 w-64 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/microsoft logo.webp') }}" alt="Microsoft" class="max-h-full w-auto object-contain">
+                                    <img src="{{ asset('website/assets/microsoft logo.webp') }}" alt="CloudFrame partner ecosystem logo - Microsoft" class="max-h-full w-auto object-contain">
                                 </div>
                                 <div class="flex h-32 w-64 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/GFT LOGO.webp') }}" alt="GFT" class="max-h-full w-auto object-contain">
+                                    <img src="{{ asset('website/assets/partners/GFT-Technologies_Logo_rgb_1.png') }}" alt="CloudFrame partner ecosystem logo - GFT" class="max-h-full w-auto object-contain">
                                 </div>
                                 <div class="flex h-32 w-64 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/EvolvingSolutions_Black.webp') }}" alt="Evolving Solutions" class="max-h-full w-auto object-contain">
+                                    <img src="{{ asset('website/assets/EvolvingSolutions_Black.webp') }}" alt="CloudFrame partner ecosystem logo - Evolving Solutions" class="max-h-full w-auto object-contain">
                                 </div>
                                 <div class="flex h-32 w-64 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/Tech_Mahindra_New_Logo.svg.webp') }}" alt="Tech Mahindra" class="max-h-full w-auto object-contain">
+                                    <img src="{{ asset('website/assets/Tech_Mahindra_New_Logo.svg.webp') }}" alt="CloudFrame partner ecosystem logo - Tech Mahindra" class="max-h-full w-auto object-contain">
                                 </div>
                                 <div class="flex h-32 w-64 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/epam.webp') }}" alt="EPAM" class="max-h-full w-auto object-contain">
+                                    <img src="{{ asset('website/assets/epam.webp') }}" alt="CloudFrame partner ecosystem logo - EPAM" class="max-h-full w-auto object-contain">
                                 </div>
                                 <div class="flex h-32 w-64 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/New Era logo.webp') }}" alt="New Era" class="max-h-full w-auto object-contain">
+                                    <img src="{{ asset('website/assets/New Era logo.webp') }}" alt="CloudFrame partner ecosystem logo - New Era" class="max-h-full w-auto object-contain">
                                 </div>
                                 <div class="flex h-32 w-64 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/microsoft logo.webp') }}" alt="Microsoft" class="max-h-full w-auto object-contain">
+                                    <img src="{{ asset('website/assets/microsoft logo.webp') }}" alt="CloudFrame partner ecosystem logo - Microsoft" class="max-h-full w-auto object-contain">
                                 </div>
                                 <div class="flex h-32 w-64 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/GFT LOGO.webp') }}" alt="GFT" class="max-h-full w-auto object-contain">
+                                    <img src="{{ asset('website/assets/partners/GFT-Technologies_Logo_rgb_1.png') }}" alt="CloudFrame partner ecosystem logo - GFT" class="max-h-full w-auto object-contain">
                                 </div>
                             </div>
                         {{-- </div>
@@ -453,28 +474,28 @@
                         <div class="relative flex overflow-x-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-128px),transparent_100%)]"> --}}
                             <div class="animate-marquee-right flex min-w-full shrink-0 items-center gap-6 py-4">
                                 <div class="flex h-32 w-64 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/azure.webp') }}" alt="Azure" class="max-h-full w-auto object-contain">
+                                    <img src="{{ asset('website/assets/azure.webp') }}" alt="CloudFrame partner ecosystem logo - Azure" class="max-h-full w-auto object-contain">
                                 </div>
                                 <div class="flex h-32 w-64 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/Amazon_Web_Services_Logo-kl.webp') }}" alt="AWS" class="max-h-full w-auto object-contain">
+                                    <img src="{{ asset('website/assets/Amazon_Web_Services_Logo-kl.webp') }}" alt="CloudFrame partner ecosystem logo - AWS" class="max-h-full w-auto object-contain">
                                 </div>
                                 <div class="flex h-32 w-64 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/googlecloud.webp') }}" alt="Google Cloud" class="max-h-full w-auto object-contain">
+                                    <img src="{{ asset('website/assets/googlecloud.webp') }}" alt="CloudFrame partner ecosystem logo - Google Cloud" class="max-h-full w-auto object-contain">
                                 </div>
                                 <div class="flex h-32 w-64 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/IBM_logo.svg.webp') }}" alt="IBM" class="max-h-full w-auto object-contain">
+                                    <img src="{{ asset('website/assets/IBM_logo.svg.webp') }}" alt="CloudFrame partner ecosystem logo - IBM" class="max-h-full w-auto object-contain">
                                 </div>
                                 <div class="flex h-32 w-64 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/azure.webp') }}" alt="Azure" class="max-h-full w-auto object-contain">
+                                    <img src="{{ asset('website/assets/azure.webp') }}" alt="CloudFrame partner ecosystem logo - Azure" class="max-h-full w-auto object-contain">
                                 </div>
                                 <div class="flex h-32 w-64 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/Amazon_Web_Services_Logo-kl.webp') }}" alt="AWS" class="max-h-full w-auto object-contain">
+                                    <img src="{{ asset('website/assets/Amazon_Web_Services_Logo-kl.webp') }}" alt="CloudFrame partner ecosystem logo - AWS" class="max-h-full w-auto object-contain">
                                 </div>
                                 <div class="flex h-32 w-64 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/googlecloud.webp') }}" alt="Google Cloud" class="max-h-full w-auto object-contain">
+                                    <img src="{{ asset('website/assets/googlecloud.webp') }}" alt="CloudFrame partner ecosystem logo - Google Cloud" class="max-h-full w-auto object-contain">
                                 </div>
                                 <div class="flex h-32 w-64 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-white/[0.03] p-6 backdrop-blur-sm transition-transform hover:scale-105">
-                                    <img src="{{ asset('website/assets/IBM_logo.svg.webp') }}" alt="IBM" class="max-h-full w-auto object-contain">
+                                    <img src="{{ asset('website/assets/IBM_logo.svg.webp') }}" alt="CloudFrame partner ecosystem logo - IBM" class="max-h-full w-auto object-contain">
                                 </div>
                             </div>
                         </div>
@@ -851,7 +872,7 @@
         </section>
 
         <section class="py-20 text-white border-t border-slate-800/50">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-3xl mx-auto text-center space-y-8">
                     <h2 class="text-3xl lg:text-4xl font-bold">
                         Ready to Transform Legacy into Velocity
@@ -866,7 +887,7 @@
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                                 </svg>
                             </a>
-                            <a href="https://calendly.com/jonathan-morris-cloudframe/30min" class="group flex justify-center items-center gap-2 px-8 py-4 glass-card hover:bg-slate-800/80 text-white font-semibold rounded-xl transition-all">
+                            <a href="https://calendly.com/jonathan-morris-CloudFrame/30min" class="group flex justify-center items-center gap-2 px-8 py-4 glass-card hover:bg-slate-800/80 text-white font-semibold rounded-xl transition-all">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-primary lucide lucide-calendar h-5 w-5">
                                     <path d="M8 2v4"></path>
                                     <path d="M16 2v4"></path>
@@ -887,5 +908,14 @@
                 <div class="flex flex-col sm:flex-row gap-4 justify-center"><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-10 rounded-md has-[&gt;svg]:px-4 bg-white text-blue-900 hover:bg-gray-100 px-8 py-6 text-lg">Contact Us</button><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive border hover:text-accent-foreground dark:bg-input/30 dark:border-input dark:hover:bg-input/50 h-10 rounded-md has-[&gt;svg]:px-4 bg-blue-800/50 hover:bg-blue-700/50 text-white border-white/30 px-8 py-6 text-lg">Schedule Demo</button></div>
             </div>
         </section> --}}
+
+        @include('website.layouts.includes.internal-links', [
+            'links' => [
+                ['label' => 'CodeNavigator', 'url' => route('codeNavigatorDetail')],
+                ['label' => 'Atlas', 'url' => route('atlas')],
+                ['label' => 'About Us', 'url' => route('about')],
+                ['label' => 'Team', 'url' => route('team')]
+            ]
+        ])
     </div>
 @endsection

@@ -87,11 +87,11 @@
         <div class="text-center max-w-3xl mx-auto">
             <p class="text-base md:text-base leading-relaxed font-[poppins] text-center">
                 Contact the Partnership Team at
-                <a href="mailto:partners@cloudframe.com?">partners@cloudframe.com</a>
+                <a href="mailto:partners@CloudFrame.com?">partners@CloudFrame.com</a>
             </p>
     
             <button class="mt-4 px-10 py-2 border border-white rounded-full  font-[poppins] hover:bg-white hover:text-black transition">
-                <a href="mailto:partners@cloudframe.com?">
+                <a href="mailto:partners@CloudFrame.com?">
                     <p class="px-10">Contact Partnership Team</p>
                 </a>
             </button>

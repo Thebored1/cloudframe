@@ -1,5 +1,17 @@
 @extends('website.layouts.main')
 
+@section('title', 'Thank You | CloudFrame')
+@section('meta_description', 'Thank you for contacting CloudFrame. We will be in touch shortly.')
+@section('canonical', 'https://CloudFrame.com/thankyou')
+@section('breadcrumbs')
+    @include('website.layouts.includes.breadcrumbs', [
+        'crumbs' => [
+            ['label' => 'Home', 'url' => route('home')],
+            ['label' => 'Thank You']
+        ]
+    ])
+@endsection
+
 @section('content')
 <div class="bg-black text-[#d9d9d9] pt-36 px-6 lg:px-14">
     <!-- About Section -->

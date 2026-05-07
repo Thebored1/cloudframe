@@ -2,6 +2,7 @@
 
 @section('title', 'Resources | CloudFrame')
 @section('meta_description', 'CloudFrame resources, articles, case studies, videos, eBooks, and news about mainframe modernization.')
+@section('canonical', 'https://CloudFrame.com/resources')
 
 @section('css')
 <style>
@@ -63,13 +64,14 @@
 
     .resources-page {
         background: #050505;
+        color: #d1d5db;
         font-family: 'Apercu', sans-serif;
     }
 
     .resources-hero {
         background: linear-gradient(to bottom, #0a0a0a, #000000);
         border-bottom: 1px solid #1f2937;
-        font-family: 'Inter', sans-serif;
+        font-family: 'Apercu', sans-serif;
     }
 
     .resources-filter-bar {
@@ -83,18 +85,18 @@
         line-height: 1;
         letter-spacing: -0.025em;
         font-weight: 700;
-        font-family: 'Inter', sans-serif;
+        font-family: 'Apercu', sans-serif;
     }
 
     .resources-hero p {
         font-size: 1.2rem;
         line-height: 1.75rem;
         font-weight: 400;
-        font-family: 'Inter', sans-serif;
+        font-family: 'Apercu', sans-serif;
     }
 
     .resources-hero .eyebrow {
-        font-family: 'Inter', sans-serif;
+        font-family: 'Apercu', sans-serif;
         font-weight: 400;
     }
 
@@ -157,12 +159,12 @@
         height: 100%;
         object-fit: cover;
         display: block;
-        opacity: 0.82;
+        opacity: 0.86;
         transition: transform 500ms ease, opacity 220ms ease;
     }
 
     .resource-card:hover .thumb img {
-        transform: scale(1.08);
+        transform: scale(1.06);
         opacity: 1;
     }
 
@@ -258,27 +260,34 @@
 
 @section('content')
 @php
-    $tabs = ['All', 'Articles', 'Case Studies', 'Videos', 'eBooks', 'News & Press'];
+    $tabs = [
+        ['key' => 'all', 'label' => 'All'],
+        ['key' => 'articles', 'label' => 'Articles'],
+        ['key' => 'case-studies', 'label' => 'Case Studies'],
+        ['key' => 'videos', 'label' => 'Videos'],
+        ['key' => 'ebooks', 'label' => 'eBooks'],
+        ['key' => 'news-press', 'label' => 'News & Press'],
+    ];
 
     $cards = [
-        ['badge' => 'Article', 'title' => 'Why modernization projects fail and how to make it a success', 'summary' => 'Discover the key pitfalls that cause modernization initiatives to fail and learn proven strategies to ensure success in your transformation journey.', 'meta' => 'Venkat Pillay', 'time' => 'Mar 15, 26', 'read' => '8 min read', 'img' => 'https://images.unsplash.com/photo-1726607424623-6d9fee974241?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwdHJhbnNmb3JtYXRpb24lMjBidXNpbmVzc3xlbnwxfHx8fDE3NzU3ODEwNTh8MA&ixlib=rb-4.1.0&q=80&w=1080'],
-        ['badge' => 'Article', 'title' => 'Why modernization is hard – series 1', 'summary' => 'The first installment exploring the fundamental challenges organizations face when embarking on mainframe modernization efforts.', 'meta' => 'Hans Otharsson', 'time' => 'Feb 28, 26', 'read' => '6 min read', 'img' => 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtYWluZnJhbWUlMjBjb21wdXRlciUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzc1ODMyOTI0fDA&ixlib=rb-4.1.0&q=80&w=1080'],
-        ['badge' => 'Article', 'title' => 'Why modernization is hard – series 2', 'summary' => 'Understanding the technical debt and legacy systems that make modernization a complex undertaking.', 'meta' => 'Hans Otharsson', 'time' => 'Mar 5, 26', 'read' => '7 min read', 'img' => 'https://images.unsplash.com/flagged/photo-1579274216947-86eaa4b00475?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkYXRhJTIwY2VudGVyJTIwc2VydmVyc3xlbnwxfHx8fDE3NzU3NDk1MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080'],
-        ['badge' => 'Article', 'title' => 'Why modernization is hard – series 3', 'summary' => 'Examining organizational resistance and cultural barriers to modernization success.', 'meta' => 'Hans Otharsson', 'time' => 'Mar 12, 26', 'read' => '6 min read', 'img' => 'https://images.unsplash.com/photo-1728933102332-a4f1a281a621?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwY29sbGFib3JhdGlvbiUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzc1NzUzNzYyfDA&ixlib=rb-4.1.0&q=80&w=1080'],
-        ['badge' => 'Article', 'title' => 'Why modernization is hard – series 4', 'summary' => 'The role of skills gaps and knowledge transfer in modernization challenges.', 'meta' => 'Hans Otharsson', 'time' => 'Mar 19, 26', 'read' => '7 min read', 'img' => 'https://images.unsplash.com/photo-1531498860502-7c67cf02f657?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGRldmVsb3BtZW50JTIwY29kaW5nfGVufDF8fHx8MTc3NTc2MjgwOHww&ixlib=rb-4.1.0&q=80&w=1080'],
-        ['badge' => 'Article', 'title' => 'Why modernization is hard – series 5', 'summary' => 'Budget constraints and ROI considerations in mainframe modernization projects.', 'meta' => 'Hans Otharsson', 'time' => 'Mar 26, 26', 'read' => '6 min read', 'img' => 'https://images.unsplash.com/photo-1573757056004-065ad36e2cf4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMGlubm92YXRpb24lMjB0ZWNobm9sb2d5fGVufDF8fHx8MTc3NTgwNzQwNHww&ixlib=rb-4.1.0&q=80&w=1080'],
-        ['badge' => 'Article', 'title' => 'Why modernization is hard – series 6', 'summary' => 'Risk management and mitigation strategies for large-scale transformation initiatives.', 'meta' => 'Hans Otharsson', 'time' => 'Apr 2, 26', 'read' => '8 min read', 'img' => 'https://images.unsplash.com/photo-1762163516269-3c143e04175c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbnRlcnByaXNlJTIwdGVjaG5vbG9neSUyMGluZnJhc3RydWN0dXJlfGVufDF8fHx8MTc3NTgzMjkyNXww&ixlib=rb-4.1.0&q=80&w=1080'],
-        ['badge' => 'Article', 'title' => 'Why modernization is hard – series 7', 'summary' => 'Integration challenges when moving from legacy to modern architectures.', 'meta' => 'Hans Otharsson', 'time' => 'Apr 9, 26', 'read' => '7 min read', 'img' => 'https://images.unsplash.com/photo-1638135459157-195c5672a179?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBhcmNoaXRlY3R1cmUlMjB0ZWNobm9sb2d5fGVufDF8fHx8MTc3NTgzMjg0N3ww&ixlib=rb-4.1.0&q=80&w=1080'],
-        ['badge' => 'Article', 'title' => 'Why modernization is hard – series 8', 'summary' => 'Data migration complexities and ensuring data integrity throughout transformation.', 'meta' => 'Hans Otharsson', 'time' => 'Apr 16, 26', 'read' => '9 min read', 'img' => 'https://images.unsplash.com/photo-1518818608552-195ed130cdf4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb2RlJTIwbWlncmF0aW9uJTIwdGVjaG5vbG9neXxlbnwxfHx8fDE3NzU4MzI5MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080'],
-        ['badge' => 'Article', 'title' => 'Why modernization is hard – series 9', 'summary' => 'Long-term maintenance and sustainability of modernized systems.', 'meta' => 'Hans Otharsson', 'time' => 'Apr 23, 26', 'read' => '6 min read', 'img' => 'https://images.unsplash.com/photo-1667984390538-3dea7a3fe33d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjbG91ZCUyMGNvbXB1dGluZyUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzc1ODA2OTE5fDA&ixlib=rb-4.1.0&q=80&w=1080'],
-        ['badge' => 'Article', 'title' => 'Modernization challenges – Db2 syntaxes', 'summary' => 'A deep dive into the specific syntax challenges when modernizing Db2 database systems.', 'meta' => 'Venkat Pillay', 'time' => 'Jan 20, 26', 'read' => '10 min read', 'img' => 'https://images.unsplash.com/photo-1631864032962-950ceb71ba9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkYXRhYmFzZSUyMG5ldHdvcmslMjB0ZWNobm9sb2d5fGVufDF8fHx8MTc3NTgzMjkyNnww&ixlib=rb-4.1.0&q=80&w=1080'],
-        ['badge' => 'Article', 'title' => 'The role of mainframe data in a hybrid cloud environment', 'summary' => 'How mainframe data integrates with modern hybrid cloud architectures.', 'meta' => 'Venkat Pillay', 'time' => 'Feb 10, 26', 'read' => '8 min read', 'img' => 'https://images.unsplash.com/photo-1667984390527-850f63192709?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoeWJyaWQlMjBjbG91ZCUyMGluZnJhc3RydWN0dXJlfGVufDF8fHx8MTc3NTgzMjkyN3ww&ixlib=rb-4.1.0&q=80&w=1080'],
-        ['badge' => 'Article', 'title' => 'Rethinking the five Rs: a story of modernization, pirates, and maybe a parrot', 'summary' => 'A creative take on the five Rs of cloud migration through an entertaining narrative.', 'meta' => 'Venkat Pillay', 'time' => 'Dec 15, 25', 'read' => '5 min read', 'img' => 'https://images.unsplash.com/photo-1667984390538-3dea7a3fe33d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjbG91ZCUyMGNvbXB1dGluZyUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzc1ODA2OTE5fDA&ixlib=rb-4.1.0&q=80&w=1080'],
-        ['badge' => 'Article', 'title' => 'The great modernization challenge', 'summary' => 'An overview of the biggest obstacles facing enterprises in their digital transformation.', 'meta' => 'Venkat Pillay', 'time' => 'Jan 8, 26', 'read' => '7 min read', 'img' => 'https://images.unsplash.com/photo-1726607424623-6d9fee974241?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwdHJhbnNmb3JtYXRpb24lMjBidXNpbmVzc3xlbnwxfHx8fDE3NzU3ODEwNTh8MA&ixlib=rb-4.1.0&q=80&w=1080'],
-        ['badge' => 'Article', 'title' => 'The human side of modernization: overcoming resistance to change', 'summary' => 'Strategies for managing organizational change and getting buy-in from stakeholders.', 'meta' => 'Venkat Pillay', 'time' => 'Nov 22, 25', 'read' => '9 min read', 'img' => 'https://images.unsplash.com/photo-1728933102332-a4f1a281a621?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwY29sbGFib3JhdGlvbiUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzc1NzUzNzYyfDA&ixlib=rb-4.1.0&q=80&w=1080'],
-        ['badge' => 'Article', 'title' => "The siren's call of greenfield rewrites", 'summary' => 'Why starting from scratch is tempting but often not the best modernization approach.', 'meta' => 'Venkat Pillay', 'time' => 'Oct 30, 25', 'read' => '6 min read', 'img' => 'https://images.unsplash.com/photo-1531498860502-7c67cf02f657?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGRldmVsb3BtZW50JTIwY29kaW5nfGVufDF8fHx8MTc3NTc2MjgwOHww&ixlib=rb-4.1.0&q=80&w=1080'],
-        ['badge' => 'Article', 'title' => 'The technical challenges to mainframe modernization', 'summary' => 'Breaking down the complex technical hurdles in mainframe transformation projects.', 'meta' => 'Venkat Pillay', 'time' => 'Sep 18, 25', 'read' => '11 min read', 'img' => 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtYWluZnJhbWUlMjBjb21wdXRlciUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzc1ODMyOTI0fDA&ixlib=rb-4.1.0&q=80&w=1080'],
-        ['badge' => 'Case Study', 'title' => 'Global bank finds a self-funding approach to mainframe modernization with GFT and CloudFrame', 'summary' => 'Learn how a major financial institution used cost savings to fund their entire modernization initiative.', 'meta' => 'CloudFrame Team', 'time' => 'Feb 5, 26', 'read' => '12 min read', 'img' => 'https://images.unsplash.com/photo-1627924657731-3f9af38e09fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiYW5raW5nJTIwdGVjaG5vbG9neSUyMGRpZ2l0YWx8ZW58MXx8fHwxNzc1NzQ3ODAwfDA&ixlib=rb-4.1.0&q=80&w=1080'],
+        ['badge' => 'Article', 'category' => 'articles', 'title' => 'Why modernization projects fail and how to make it a success', 'summary' => 'Discover the key pitfalls that cause modernization initiatives to fail and learn proven strategies to ensure success in your transformation journey.', 'meta' => 'Venkat Pillay', 'time' => 'Mar 15, 26', 'read' => '8 min read', 'img' => 'https://images.unsplash.com/photo-1726607424623-6d9fee974241?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwdHJhbnNmb3JtYXRpb24lMjBidXNpbmVzc3xlbnwxfHx8fDE3NzU3ODEwNTh8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+        ['badge' => 'Article', 'category' => 'articles', 'title' => 'Why modernization is hard - series 1', 'summary' => 'The first installment exploring the fundamental challenges organizations face when embarking on mainframe modernization efforts.', 'meta' => 'Hans Otharsson', 'time' => 'Feb 28, 26', 'read' => '6 min read', 'img' => 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtYWluZnJhbWUlMjBjb21wdXRlciUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzc1ODMyOTI0fDA&ixlib=rb-4.1.0&q=80&w=1080'],
+        ['badge' => 'Article', 'category' => 'articles', 'title' => 'Why modernization is hard - series 2', 'summary' => 'Understanding the technical debt and legacy systems that make modernization a complex undertaking.', 'meta' => 'Hans Otharsson', 'time' => 'Mar 5, 26', 'read' => '7 min read', 'img' => 'https://images.unsplash.com/flagged/photo-1579274216947-86eaa4b00475?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkYXRhJTIwY2VudGVyJTIwc2VydmVyc3xlbnwxfHx8fDE3NzU3NDk1MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+        ['badge' => 'Article', 'category' => 'articles', 'title' => 'Why modernization is hard - series 3', 'summary' => 'Examining organizational resistance and cultural barriers to modernization success.', 'meta' => 'Hans Otharsson', 'time' => 'Mar 12, 26', 'read' => '6 min read', 'img' => 'https://images.unsplash.com/photo-1728933102332-a4f1a281a621?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwY29sbGFib3JhdGlvbiUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzc1NzUzNzYyfDA&ixlib=rb-4.1.0&q=80&w=1080'],
+        ['badge' => 'Article', 'category' => 'articles', 'title' => 'Why modernization is hard - series 4', 'summary' => 'The role of skills gaps and knowledge transfer in modernization challenges.', 'meta' => 'Hans Otharsson', 'time' => 'Mar 19, 26', 'read' => '7 min read', 'img' => 'https://images.unsplash.com/photo-1531498860502-7c67cf02f657?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGRldmVsb3BtZW50JTIwY29kaW5nfGVufDF8fHx8MTc3NTc2MjgwOHww&ixlib=rb-4.1.0&q=80&w=1080'],
+        ['badge' => 'Article', 'category' => 'articles', 'title' => 'Why modernization is hard - series 5', 'summary' => 'Budget constraints and ROI considerations in mainframe modernization projects.', 'meta' => 'Hans Otharsson', 'time' => 'Mar 26, 26', 'read' => '6 min read', 'img' => 'https://images.unsplash.com/photo-1573757056004-065ad36e2cf4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMGlubm92YXRpb24lMjB0ZWNobm9sb2d5fGVufDF8fHx8MTc3NTgwNzQwNHww&ixlib=rb-4.1.0&q=80&w=1080'],
+        ['badge' => 'Article', 'category' => 'articles', 'title' => 'Why modernization is hard - series 6', 'summary' => 'Risk management and mitigation strategies for large-scale transformation initiatives.', 'meta' => 'Hans Otharsson', 'time' => 'Apr 2, 26', 'read' => '8 min read', 'img' => 'https://images.unsplash.com/photo-1762163516269-3c143e04175c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbnRlcnByaXNlJTIwdGVjaG5vbG9neSUyMGluZnJhc3RydWN0dXJlfGVufDF8fHx8MTc3NTgzMjkyNXww&ixlib=rb-4.1.0&q=80&w=1080'],
+        ['badge' => 'Article', 'category' => 'articles', 'title' => 'Why modernization is hard - series 7', 'summary' => 'Integration challenges when moving from legacy to modern architectures.', 'meta' => 'Hans Otharsson', 'time' => 'Apr 9, 26', 'read' => '7 min read', 'img' => 'https://images.unsplash.com/photo-1638135459157-195c5672a179?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBhcmNoaXRlY3R1cmUlMjB0ZWNobm9sb2d5fGVufDF8fHx8MTc3NTgzMjg0N3ww&ixlib=rb-4.1.0&q=80&w=1080'],
+        ['badge' => 'Article', 'category' => 'articles', 'title' => 'Why modernization is hard - series 8', 'summary' => 'Data migration complexities and ensuring data integrity throughout transformation.', 'meta' => 'Hans Otharsson', 'time' => 'Apr 16, 26', 'read' => '9 min read', 'img' => 'https://images.unsplash.com/photo-1518818608552-195ed130cdf4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb2RlJTIwbWlncmF0aW9uJTIwdGVjaG5vbG9neXxlbnwxfHx8fDE3NzU4MzI5MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+        ['badge' => 'Article', 'category' => 'articles', 'title' => 'Why modernization is hard - series 9', 'summary' => 'Long-term maintenance and sustainability of modernized systems.', 'meta' => 'Hans Otharsson', 'time' => 'Apr 23, 26', 'read' => '6 min read', 'img' => 'https://images.unsplash.com/photo-1667984390538-3dea7a3fe33d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjbG91ZCUyMGNvbXB1dGluZyUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzc1ODA2OTE5fDA&ixlib=rb-4.1.0&q=80&w=1080'],
+        ['badge' => 'Article', 'category' => 'articles', 'title' => 'Modernization challenges - Db2 syntaxes', 'summary' => 'A deep dive into the specific syntax challenges when modernizing Db2 database systems.', 'meta' => 'Venkat Pillay', 'time' => 'Jan 20, 26', 'read' => '10 min read', 'img' => 'https://images.unsplash.com/photo-1631864032962-950ceb71ba9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkYXRhYmFzZSUyMG5ldHdvcmslMjB0ZWNobm9sb2d5fGVufDF8fHx8MTc3NTgzMjkyNnww&ixlib=rb-4.1.0&q=80&w=1080'],
+        ['badge' => 'Article', 'category' => 'articles', 'title' => 'The role of mainframe data in a hybrid cloud environment', 'summary' => 'How mainframe data integrates with modern hybrid cloud architectures.', 'meta' => 'Venkat Pillay', 'time' => 'Feb 10, 26', 'read' => '8 min read', 'img' => 'https://images.unsplash.com/photo-1667984390527-850f63192709?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxoeWJyaWQlMjBjbG91ZCUyMGluZnJhc3RydWN0dXJlfGVufDF8fHx8MTc3NTgzMjkyN3ww&ixlib=rb-4.1.0&q=80&w=1080'],
+        ['badge' => 'Article', 'category' => 'articles', 'title' => 'Rethinking the five Rs: a story of modernization, pirates, and maybe a parrot', 'summary' => 'A creative take on the five Rs of cloud migration through an entertaining narrative.', 'meta' => 'Venkat Pillay', 'time' => 'Dec 15, 25', 'read' => '5 min read', 'img' => 'https://images.unsplash.com/photo-1667984390538-3dea7a3fe33d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjbG91ZCUyMGNvbXB1dGluZyUyMHRlY2hub2xvZ3l8ZW58MXx8fHx8fDE3NzU4MDY5MTl8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+        ['badge' => 'Article', 'category' => 'articles', 'title' => 'The great modernization challenge', 'summary' => 'An overview of the biggest obstacles facing enterprises in their digital transformation.', 'meta' => 'Venkat Pillay', 'time' => 'Jan 8, 26', 'read' => '7 min read', 'img' => 'https://images.unsplash.com/photo-1726607424623-6d9fee974241?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkaWdpdGFsJTIwdHJhbnNmb3JtYXRpb24lMjBidXNpbmVzc3xlbnwxfHx8fDE3NzU3ODEwNTh8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+        ['badge' => 'Article', 'category' => 'articles', 'title' => 'The human side of modernization: overcoming resistance to change', 'summary' => 'Strategies for managing organizational change and getting buy-in from stakeholders.', 'meta' => 'Venkat Pillay', 'time' => 'Nov 22, 25', 'read' => '9 min read', 'img' => 'https://images.unsplash.com/photo-1728933102332-a4f1a281a621?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0ZWFtJTIwY29sbGFib3JhdGlvbiUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzc1NzUzNzYyfDA&ixlib=rb-4.1.0&q=80&w=1080'],
+        ['badge' => 'Article', 'category' => 'articles', 'title' => "The siren's call of greenfield rewrites", 'summary' => 'Why starting from scratch is tempting but often not the best modernization approach.', 'meta' => 'Venkat Pillay', 'time' => 'Oct 30, 25', 'read' => '6 min read', 'img' => 'https://images.unsplash.com/photo-1531498860502-7c67cf02f657?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGRldmVsb3BtZW50JTIwY29kaW5nfGVufDF8fHx8MTc3NTc2MjgwOHww&ixlib=rb-4.1.0&q=80&w=1080'],
+        ['badge' => 'Article', 'category' => 'articles', 'title' => 'The technical challenges to mainframe modernization', 'summary' => 'Breaking down the complex technical hurdles in mainframe transformation projects.', 'meta' => 'Venkat Pillay', 'time' => 'Sep 18, 25', 'read' => '11 min read', 'img' => 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtYWluZnJhbWUlMjBjb21wdXRlciUyMHRlY2hub2xvZ3l8ZW58MXx8fHx8fDE3NzU4MzI5MjR8MA&ixlib=rb-4.1.0&q=80&w=1080'],
+        ['badge' => 'Case Study', 'category' => 'case-studies', 'title' => 'Global bank finds a self-funding approach to mainframe modernization with GFT and CloudFrame', 'summary' => 'Learn how a major financial institution used cost savings to fund their entire modernization initiative.', 'meta' => 'CloudFrame Team', 'time' => 'Feb 5, 26', 'read' => '12 min read', 'img' => 'https://images.unsplash.com/photo-1627924657731-3f9af38e09fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxiYW5raW5nJTIwdGVjaG5vbG9neSUyMGRpZ2l0YWx8ZW58MXx8fHwxNzc1NzQ3ODAwfDA&ixlib=rb-4.1.0&q=80&w=1080'],
     ];
 @endphp
 
@@ -301,12 +310,8 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
             <div class="flex flex-wrap gap-3">
                 @foreach($tabs as $tab)
-                    <button
-                        type="button"
-                        class="resource-pill {{ $loop->first ? 'is-active' : '' }}"
-                        data-filter="{{ $loop->first ? 'all' : ($tab === 'Articles' ? 'articles' : ($tab === 'Case Studies' ? 'case-studies' : ($tab === 'Videos' ? 'videos' : ($tab === 'eBooks' ? 'ebooks' : 'news-press')))) }}"
-                    >
-                        {{ strtoupper($tab) }}
+                    <button type="button" class="resource-pill {{ $loop->first ? 'is-active' : '' }}" data-filter="{{ $tab['key'] }}">
+                        {{ strtoupper($tab['label']) }}
                     </button>
                 @endforeach
             </div>
@@ -319,7 +324,7 @@
         </div>
         <div id="resources-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             @foreach($cards as $card)
-                <article class="resource-card group" data-category="{{ $card['badge'] === 'Case Study' ? 'case-studies' : 'articles' }}">
+                <article class="resource-card group" data-category="{{ $card['category'] }}">
                     <div class="thumb">
                         <img src="{{ $card['img'] }}" alt="{{ $card['title'] }}">
                     </div>
@@ -357,9 +362,9 @@
             let visibleCount = 0;
 
             pills.forEach((pill) => {
-                const isActive = pill.dataset.filter === filter;
-                pill.classList.toggle('is-active', isActive);
-                pill.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+                const active = pill.dataset.filter === filter;
+                pill.classList.toggle('is-active', active);
+                pill.setAttribute('aria-pressed', active ? 'true' : 'false');
             });
 
             cards.forEach((card) => {
@@ -384,4 +389,3 @@
     });
 </script>
 @endsection
-

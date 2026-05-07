@@ -130,11 +130,11 @@
             <h2 class="text-3xl md:text-5xl font-bold">Schedule a call</h2>
             <p class="text-sm md:text-lg mt-8">CloudFrame frees mainframe applications from COBOL, giving customers automated, low-risk, low-cost ways to transform those applications into fully supportable cloud-native Java.</p>
             {{-- <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-8">
-                <a href="https://calendly.com/cloudframe-introduction-mac-boyle/30min" class="inline-block text-base px-12 rounded-full bg-white text-darkBlue border border-border border-opacity-20 py-3 w-full">Schedule a Call</a>
+                <a href="https://calendly.com/CloudFrame-introduction-mac-boyle/30min" class="inline-block text-base px-12 rounded-full bg-white text-darkBlue border border-border border-opacity-20 py-3 w-full">Schedule a Call</a>
                 <button class="text-base px-12 rounded-full bg-black text-white border border-border border-opacity-20 py-3 w-full">COBOL Assessment</button>
             </div> --}}
             <div class="mt-8">
-                <a href="https://calendly.com/cloudframe-introduction-mac-boyle/30min" class="text-base px-12 rounded-full bg-white text-darkBlue border border-border border-opacity-20 py-3 w-full">Schedule a Call</a>
+                <a href="https://calendly.com/CloudFrame-introduction-mac-boyle/30min" class="text-base px-12 rounded-full bg-white text-darkBlue border border-border border-opacity-20 py-3 w-full">Schedule a Call</a>
             </div>
         </div>
     </section>

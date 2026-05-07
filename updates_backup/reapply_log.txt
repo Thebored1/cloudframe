@@ -1,0 +1,16 @@
+=== Reapply Started ===
+Applied ZIP: cloudframe_changes.zip
+Applied ZIP: CloudFrame_Edits.zip
+Applied ZIP: footer_additional_edits.zip
+Applied ZIP: ISG_AWARDS_UPDATE_PACKAGE_v2.zip
+Applied ZIP: partners_three_changes.zip
+Applied ZIP: project_changes_bundle.zip
+Applied ZIP: cloudframe.com_2026-04-01_seo_views_changed_only.zip
+Applied ZIP: cloudframe_changes_2026-04-07.zip
+Applied ZIP: cloudframe_codex_edits_2026-04-10_123022.zip
+Loose override: home.blade.php -> C:\Projects\cloudframe.com_2026-03-31\resources\views\website\home.blade.php
+Loose override: isg_awards.blade.php -> C:\Projects\cloudframe.com_2026-03-31\isg_awards.blade.php
+Loose override: isg_awards.blade.php -> C:\Projects\cloudframe.com_2026-03-31\resources\views\website\isg_awards.blade.php
+Loose override: main.blade.php -> C:\Projects\cloudframe.com_2026-03-31\resources\views\website\layouts\main.blade.php
+Loose override: main.blade.php -> C:\Projects\cloudframe.com_2026-03-31\resources\views\website\layouts1\main.blade.php
+=== Reapply Completed ===

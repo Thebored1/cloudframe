@@ -1,5 +1,18 @@
 @extends('website.layouts.main')
 
+@section('title', 'Atlas Contact | CloudFrame')
+@section('meta_description', 'Contact CloudFrame to learn more about Atlas and mainframe application understanding.')
+@section('canonical', 'https://CloudFrame.com/atlas-contact')
+@section('breadcrumbs')
+    @include('website.layouts.includes.breadcrumbs', [
+        'crumbs' => [
+            ['label' => 'Home', 'url' => route('home')],
+            ['label' => 'Atlas', 'url' => route('atlas')],
+            ['label' => 'Contact']
+        ]
+    ])
+@endsection
+
 @section('headercolor') text-black @endsection
 
 @section('css-links')

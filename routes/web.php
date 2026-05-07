@@ -51,6 +51,7 @@ Route::get('/atlas-contact', [PageController::class, 'atlasContact'])->name('atl
 Route::post('/atlas-contact', [PageController::class, 'atlasContactEmail'])->name('atlasContact.email');
 Route::get('/atlas-thankyou', [PageController::class, 'atlasThankyou'])->name('atlasThankyou');
 Route::get('/privacy-policy', [PageController::class, 'privacypolicy'])->name('privacypolicy');
+Route::get('/isgawards', [PageController::class, 'isgAwards'])->name('isgAwards');
 
 
 // Admin Routes Protected by auth

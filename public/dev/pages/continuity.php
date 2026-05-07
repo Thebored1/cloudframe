@@ -119,7 +119,7 @@
             </p>
 
             <button class="mt-14 px-10 py-2 mb-10 border border-gray-800 rounded-full  font-[poppins] hover:bg-black hover:text-white transition">
-                <a href="https://calendly.com/cloudframe-introduction-mac-boyle/30min">
+                <a href="https://calendly.com/CloudFrame-introduction-mac-boyle/30min">
                     <p class="px-10">Arrange a Demo</p>
                 </a>
             </button>

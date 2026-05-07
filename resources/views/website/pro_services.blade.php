@@ -1,22 +1,31 @@
 @extends('website.layouts.main')
 
-@section('title', 'Mainframe Modernization Services | CloudFrame Professionals')
-@section('meta_description', 'CloudFrame’s Professional Services deliver risk-free mainframe modernization using deterministic transformation and Atlas system intelligence.')
-
+@section('title', 'Mainframe Modernization & COBOL Transformation Services  | CloudFrame')
+@section('meta_description', 'CloudFrame Professional Services guide enterprises through mainframe modernization—from COBOL analysis to Java transformation and cloud deployment with reduced risk.')
+@section('canonical', 'https://CloudFrame.com/pro-services')
 @section('schema')
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "CloudFrame Professional Services",
-  "provider": {
-    "@type": "Organization",
-    "name": "CloudFrame"
-  },
-  "description": "CloudFrame’s Professional Services deliver risk-free mainframe modernization using deterministic transformation and Atlas system intelligence.",
-  "serviceType": "Mainframe Modernization Services"
-}
-</script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "name": "CloudFrame Professional Services",
+            "provider": {
+                "@type": "Organization",
+                "name": "CloudFrame"
+            },
+            "url": "https://CloudFrame.com/pro-services",
+            "description": "CloudFrame Professional Services guide enterprises through mainframe modernization—from COBOL analysis to Java transformation and cloud deployment with reduced risk."
+        }
+    </script>
+@endsection
+
+@section('breadcrumbs')
+    @include('website.layouts.includes.breadcrumbs', [
+        'crumbs' => [
+            ['label' => 'Home', 'url' => route('home')],
+            ['label' => 'Services']
+        ]
+    ])
 @endsection
 
 @section('css')
@@ -88,7 +97,7 @@
             </div>
 
             <!-- Hero content -->
-            <div class="container max-w-5xl px-6 lg:px-12 relative z-10">
+            <div class="site-container relative z-10">
                 {{-- <span class="text-xs uppercase tracking-[0.2em] text-blue-300/80 font-medium mt-8">CloudFrame | CodeNavigator</span> --}}
                 <span class="text-base tracking-[0.2em] font-medium mt-8">cloud<span class="text-primary">frame</span> | Professional Services</span>
                 {{-- <h1 class="text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mt-8">
@@ -96,7 +105,7 @@
                 with <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Deterministic Precision</span>
             </h1> --}}
                 <h1 class="text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mt-8 mb-4">
-                    Expert CloudFrame <span class="text-primary">Modernization Services</span>
+                    Mainframe Modernization <span class="text-primary">Pro Services</span>
                 </h1>
                 <p class="text-base md:text-xl text-slate-300 leading-relaxed">CloudFrame Professional Services delivers seasoned expertise, helping you transform mainframe applications and manage risk with AI-enabled orchestration, validation, and governance.</p>
                 <div class="max-w-lg mt-12">
@@ -109,7 +118,7 @@
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                             </svg>
                         </a>
-                        <a href="https://calendly.com/jonathan-morris-cloudframe/30min" class="group flex justify-center items-center gap-2 px-8 py-4 glass-card hover:bg-slate-800/80 text-white font-semibold rounded-xl transition-all">
+                        <a href="https://calendly.com/jonathan-morris-CloudFrame/30min" class="group flex justify-center items-center gap-2 px-8 py-4 glass-card hover:bg-slate-800/80 text-white font-semibold rounded-xl transition-all">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-primary lucide lucide-calendar h-5 w-5">
                                 <path d="M8 2v4"></path>
                                 <path d="M16 2v4"></path>
@@ -122,10 +131,10 @@
             </div>
         </section>
         <section class="py-20">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="grid lg:grid-cols-2 gap-12 items-center">
                     <div class="relative aspect-video bg-gray-900 rounded-xl overflow-hidden shadow-2xl">
-                        <img src="{{ asset('website/assets/images/mohammad-rahmani-W-LQbAUhE64-unsplash.webp') }}" alt="CloudFrame Professional Services team specializing in mainframe modernization" class="w-full h-full object-cover">
+                        <img src="{{ asset('website/assets/images/mohammad-rahmani-W-LQbAUhE64-unsplash.webp') }}" alt="CloudFrame Professional Services guiding enterprise mainframe modernization and COBOL transformation" class="w-full h-full object-cover">
                     </div>
                     <div class="space-y-6">
                         <h2 class="text-3xl lg:text-4xl font-semibold">
@@ -139,7 +148,7 @@
             </div>
         </section>
         <section class="py-20">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-5xl mx-auto">
                     <div class="glass-card rounded-2xl p-12 border border-violet-500/20">
                         {{-- <div class="bg-white rounded-2xl p-12 shadow-sm border border-gray-200"> --}}
@@ -351,7 +360,7 @@
         </section>
 
         <section class="py-20 border-t border-slate-800/50">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-6xl mx-auto">
                     <h2 class="text-3xl lg:text-4xl font-bold text-center mb-12">
                         Why CloudFrame Professional Services?
@@ -407,7 +416,7 @@
         </section>
 
         <section class="py-20 border-t border-slate-800/50">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-6xl mx-auto">
                     <h2 class="text-3xl lg:text-4xl font-bold text-center mb-8 text-white">
                         CloudFrame Services Offerings
@@ -492,7 +501,7 @@
         </section>
 
         <section class="py-20 border-t border-slate-800/50">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-6xl mx-auto">
                     <h2 class="text-3xl lg:text-4xl font-bold text-center mb-12">
                         CloudFrame Modernization Offerings
@@ -756,7 +765,7 @@
         @endif
 
         <section class="py-20 text-white border-t border-slate-800/50">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-3xl mx-auto text-center space-y-8">
                     <h2 class="text-3xl lg:text-4xl font-bold">
                         Start Your Modernization Journey with CloudFrame
@@ -771,7 +780,7 @@
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
                                 </svg>
                             </a>
-                            <a href="https://calendly.com/jonathan-morris-cloudframe/30min" class="group flex justify-center items-center gap-2 px-8 py-4 glass-card hover:bg-slate-800/80 text-white font-semibold rounded-xl transition-all">
+                            <a href="https://calendly.com/jonathan-morris-CloudFrame/30min" class="group flex justify-center items-center gap-2 px-8 py-4 glass-card hover:bg-slate-800/80 text-white font-semibold rounded-xl transition-all">
                                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-primary lucide lucide-calendar h-5 w-5">
                                     <path d="M8 2v4"></path>
                                     <path d="M16 2v4"></path>
@@ -785,6 +794,15 @@
             </div>
         </section>
     </div>
+    @include('website.layouts.includes.internal-links', [
+        'links' => [
+            ['label' => 'Partners', 'url' => route('partners')],
+            ['label' => 'CodeNavigator', 'url' => route('codeNavigatorDetail')],
+            ['label' => 'Atlas', 'url' => route('atlas')],
+            ['label' => 'About Us', 'url' => route('about')],
+            ['label' => 'Team', 'url' => route('team')]
+        ]
+    ])
 @endsection
 @section('js')
 @endsection

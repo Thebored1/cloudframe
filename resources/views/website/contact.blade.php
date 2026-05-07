@@ -1,5 +1,33 @@
 @extends('website.layouts.main')
 
+@section('title', 'Contact CloudFrame | Mainframe Modernization')
+@section('meta_description', 'Contact CloudFrame to discuss mainframe modernization, COBOL transformation, and how our platform can accelerate your journey.')
+@section('canonical', 'https://CloudFrame.com/contact-us')
+@section('schema')
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "CloudFrame",
+            "url": "https://CloudFrame.com/",
+            "contactPoint": {
+                "@type": "ContactPoint",
+                "contactType": "sales",
+                "url": "https://CloudFrame.com/contact-us"
+            }
+        }
+    </script>
+@endsection
+
+@section('breadcrumbs')
+    @include('website.layouts.includes.breadcrumbs', [
+        'crumbs' => [
+            ['label' => 'Home', 'url' => route('home')],
+            ['label' => 'Contact']
+        ]
+    ])
+@endsection
+
 @section('css-links')
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@24.5.0/build/css/intlTelInput.css">
 @endsection

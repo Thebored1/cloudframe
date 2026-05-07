@@ -33,7 +33,7 @@ class PageController extends Controller
         //dd($posts);
         return view('website.home', compact('posts','category_name'));
     }
-    
+
     // public function homeRedesign(){
     //     // Home page id is 1
     //     $home_categories = PageCategory::where('page_id', 1)->pluck('category_id')->toArray();
@@ -198,19 +198,19 @@ class PageController extends Controller
         if($resArr['score'] < 0.5){
             return redirect()->back()->with('error', 'Captcha verification failed!');
         }
-        // if($resArr['hostname'] != "cloudframe.com"){
+        // if($resArr['hostname'] != "CloudFrame.com"){
         //     return redirect()->back()->with('error', 'Captcha verification failed!');
         // }
     
         try {
-            // Receiver Email: mac.boyle@cloudframe.com
+            // Receiver Email: mac.boyle@CloudFrame.com
             /*  ==========
                 Date: 01 Sep, 2025
                 Ref: Elango
                 Changes: Change to address and add cc
-                Og: Mail::to('mac.boyle@cloudframe.com')->send(new TestMail($request->all()));
+                Og: Mail::to('mac.boyle@CloudFrame.com')->send(new TestMail($request->all()));
             */
-            Mail::to('jonathan.morris@cloudframe.com')->cc(['vibha.balaji@cloudframe.com', 'michael.edelson@cloudframe.com'])->send(new TestMail($request->all()));
+            Mail::to('jonathan.morris@CloudFrame.com')->cc(['vibha.balaji@CloudFrame.com', 'michael.edelson@CloudFrame.com'])->send(new TestMail($request->all()));
         } catch(\Exception $e){
             return redirect()->back()->with('error', 'There is some error generated.'.$e->getMessage());
         }
@@ -280,20 +280,20 @@ class PageController extends Controller
         if($resArr['score'] < 0.5){
             return redirect()->back()->with('error', 'Captcha verification failed!');
         }
-        // if($resArr['hostname'] != "cloudframe.com"){
+        // if($resArr['hostname'] != "CloudFrame.com"){
         //     return redirect()->back()->with('error', 'Captcha verification failed!');
         // }
     
         try {
-            // Receiver Email: mac.boyle@cloudframe.com
+            // Receiver Email: mac.boyle@CloudFrame.com
             /*  ==========
                 Date: 01 Sep, 2025
                 Ref: Elango
                 Changes: Change to address and add cc
-                Og: Mail::to('mac.boyle@cloudframe.com')->send(new TestMail($request->all()));
+                Og: Mail::to('mac.boyle@CloudFrame.com')->send(new TestMail($request->all()));
             */
             // Mail::to('vdruwanshi@gmail.com')->send(new AtlasEnquiryMail($request->all()));
-            Mail::to('jonathan.morris@cloudframe.com')->cc(['vibha.balaji@cloudframe.com', 'michael.edelson@cloudframe.com'])->send(new AtlasEnquiryMail($request->all()));
+            Mail::to('jonathan.morris@CloudFrame.com')->cc(['vibha.balaji@CloudFrame.com', 'michael.edelson@CloudFrame.com'])->send(new AtlasEnquiryMail($request->all()));
         } catch(\Exception $e){
             return redirect()->back()->with('error', 'There is some error generated.'.$e->getMessage());
         }
@@ -337,6 +337,10 @@ class PageController extends Controller
 
     public function help(){
         return view('website.help');
+    }
+
+    public function isgAwards(){
+        return view('website.isg_awards');
     }
     
     public function thankyou(){

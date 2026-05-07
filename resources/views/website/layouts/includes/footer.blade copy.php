@@ -55,7 +55,7 @@
             <a href="https://www.youtube.com/channel/UC8DihHhZ3yYCuL9L7K6kqFg">
                 <img src="{{ asset('website/assets/images/social-icon-1.svg') }}" alt="social icon" class="mr-6 md:ml-6 md:mr-0 w-[30px] h-[30px]" />
             </a>
-            <a href="https://www.linkedin.com/company/cloudframe" target="_blank">
+            <a href="https://www.linkedin.com/company/CloudFrame" target="_blank">
                 <img src="{{ asset('website/assets/images/social-icon-2.svg') }}" alt="social icon" class="mr-6 md:ml-6 md:mr-0 w-[24px] h-[24px]" />
             </a>
             {{-- <a href="#">

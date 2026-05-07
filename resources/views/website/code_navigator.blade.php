@@ -1,5 +1,33 @@
 @extends('website.layouts.main')
 
+@section('title', 'Mainframe Modernization Suite | CloudFrame Platform')
+@section('meta_description', 'The CloudFrame Modernization Suite combines Atlas and CodeNavigator to analyze, understand, and transform COBOL and mainframe applications into modern Java architectures.')
+@section('canonical', 'https://CloudFrame.com/CFModernizationSuite')
+@section('schema')
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Product",
+            "name": "CloudFrame Modernization Suite",
+            "brand": {
+                "@type": "Organization",
+                "name": "CloudFrame"
+            },
+            "url": "https://CloudFrame.com/CFModernizationSuite",
+            "description": "The CloudFrame Modernization Suite combines Atlas and CodeNavigator to analyze, understand, and transform COBOL and mainframe applications into modern Java architectures."
+        }
+    </script>
+@endsection
+
+@section('breadcrumbs')
+    @include('website.layouts.includes.breadcrumbs', [
+        'crumbs' => [
+            ['label' => 'Home', 'url' => route('home')],
+            ['label' => 'Modernization Suite']
+        ]
+    ])
+@endsection
+
 @section('css')
 @endsection
 
@@ -40,7 +68,7 @@
         <!--  ==========
             Date: 28 Aug, 2025
             Ref: Vibha
-            Changes: change codenavigator logo to cloudframe logo and add atlas and codenavigator logo below
+            Changes: change codenavigator logo to CloudFrame logo and add atlas and codenavigator logo below
             Og: <div class="relative z-40 flex justify-center items-center">
             <img src="{{asset('website/assets/images/modernization_suite.webp')}}" alt="CodeNavigator Logo" class="w-[330px] lg:w-[930px]" />
         </div>
@@ -48,18 +76,18 @@
         <div class="relative z-40 flex justify-center items-center">
             <div class="pd-8 lg:w-[36rem] xl:w-auto">
                 <a href="{{route('codeNavigator')}}">
-                    <img src="{{ asset('website/assets/images/cf_modernization_suite.webp') }}" alt="CF Modernization Suite Logo" class="w-[330px] lg:w-[612px] lg:mt-0 justify-self-center" />
+                    <img src="{{ asset('website/assets/images/cf_modernization_suite.webp') }}" alt="CloudFrame Modernization Suite platform logo" class="w-[330px] lg:w-[612px] lg:mt-0 justify-self-center" />
                 </a>
 
                 <div class="flex justify-evenly">
                     <div>
                         <a href="{{route('atlas')}}">
-                            <img src="{{ asset('website/assets/images/atlas_logo_2.webp') }}" alt="Atlas Logo" class="w-[130px] lg:w-[180px] mt-4 lg:mt-0" />
+                            <img src="{{ asset('website/assets/images/atlas_logo_2.webp') }}" alt="Atlas product logo" class="w-[130px] lg:w-[180px] mt-4 lg:mt-0" />
                         </a>
                     </div>
                     <div>
                         <a href="{{route('codeNavigatorDetail')}}">
-                            <img src="{{ asset('website/assets/images/full_logo_blue_white.webp') }}" alt="Code Navigator Logo" class="w-[130px] lg:w-[210px] mt-6 lg:mt-2" />
+                            <img src="{{ asset('website/assets/images/full_logo_blue_white.webp') }}" alt="CodeNavigator COBOL modernization platform by CloudFrame" class="w-[130px] lg:w-[210px] mt-6 lg:mt-2" />
                         </a>
                     </div>
 
@@ -71,6 +99,7 @@
         <!-- Hero Text Blurred Box -->
         <div class="relative max-w-6xl mx-auto px-6 mt-20 lg:mt-14">
             <div class="bg-opacity-200 backdrop-blur-md text-center md:text-left">
+                <h1 class="text-3xl md:text-5xl font-bold mb-6">Unified Mainframe Modernization Suite</h1>
                 <p class="text-[16px] md:text-[16px] text-left font-[poppins]">
                     The CloudFrame Modernization Suite—powered by Atlas and CodeNavigator—delivers a structured, guided modernization journey designed to minimize disruption, maximize efficiency, and position your applications for a future-ready architecture. Recognizing that every organization is at a different stage of its transformation, the Suite provides deep insight into your legacy applications through Atlas, while CodeNavigator enables precise, high-fidelity transformation to modern cloud-native targets. Together, they support three strategic pathways—<strong>Retain, Refactor, and Reimagine</strong>—allowing you to modernize at your own pace, with full visibility and control. This approach helps you optimize cost, manage risk, and ensure long-term scalability as your business evolves.
                 </p>
@@ -340,12 +369,21 @@
                     Date: 03 Sep, 2025
                     Ref: Elango
                     Changes: Change link from mac boyle to jonathan morris
-                    Og: <a href="https://calendly.com/cloudframe-introduction-mac-boyle/30min" class="border border-gray-600 px-10 py-2 lg:px-20 rounded-full text-base font-['Poppins'] text-black-600s hover:bg-black hover:text-white transition">Arrange a Demo</a>
+                    Og: <a href="https://calendly.com/CloudFrame-introduction-mac-boyle/30min" class="border border-gray-600 px-10 py-2 lg:px-20 rounded-full text-base font-['Poppins'] text-black-600s hover:bg-black hover:text-white transition">Arrange a Demo</a>
                 -->
-                <a href="https://calendly.com/jonathan-morris-cloudframe/30min" class="border border-gray-600 px-10 py-2 lg:px-20 rounded-full text-base font-['Poppins'] text-black-600s hover:bg-black hover:text-white transition">Arrange a Demo</a>
+                <a href="https://calendly.com/jonathan-morris-CloudFrame/30min" class="border border-gray-600 px-10 py-2 lg:px-20 rounded-full text-base font-['Poppins'] text-black-600s hover:bg-black hover:text-white transition">Arrange a Demo</a>
             </div>
         </div>
     </section>
+
+    @include('website.layouts.includes.internal-links', [
+        'links' => [
+            ['label' => 'Atlas', 'url' => route('atlas')],
+            ['label' => 'CodeNavigator', 'url' => route('codeNavigatorDetail')],
+            ['label' => 'Home', 'url' => route('home')],
+            ['label' => 'Partners', 'url' => route('partners')]
+        ]
+    ])
 </div>
 @endsection
 

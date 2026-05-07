@@ -1,257 +1,250 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset
-      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
-            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 <!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
 
 
 <url>
-  <loc>https://cloudframe.com/</loc>
+  <loc>https://CloudFrame.com/</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>1.00</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/codenavigator</loc>
+  <loc>https://CloudFrame.com/codenavigator</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/customers</loc>
+  <loc>https://CloudFrame.com/customers</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/partners</loc>
+  <loc>https://CloudFrame.com/partners</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resources</loc>
+  <loc>https://CloudFrame.com/resources</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/team</loc>
+  <loc>https://CloudFrame.com/team</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/contact-us</loc>
+  <loc>https://CloudFrame.com/contact-us</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.80</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/codenavigator-app</loc>
+  <loc>https://CloudFrame.com/codenavigator-app</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/financial--services-firm-accelerates-application-modernization-by-automating-junit-test-case-generation</loc>
+  <loc>https://CloudFrame.com/resource/financial--services-firm-accelerates-application-modernization-by-automating-junit-test-case-generation</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/telecom-company-reduced-mainframe-application-costs-with-cloudframe</loc>
+  <loc>https://CloudFrame.com/resource/telecom-company-reduced-mainframe-application-costs-with-CloudFrame</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/large-credit--card-company-successfully-migrates-two-cobol-applications-with-over-200-batch-jobs-in-record-time</loc>
+  <loc>https://CloudFrame.com/resource/large-credit--card-company-successfully-migrates-two-cobol-applications-with-over-200-batch-jobs-in-record-time</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resources?category=ARTICLES</loc>
+  <loc>https://CloudFrame.com/resources?category=ARTICLES</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resources?category=CASE%20STUDIES</loc>
+  <loc>https://CloudFrame.com/resources?category=CASE%20STUDIES</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resources?category=NEWS</loc>
+  <loc>https://CloudFrame.com/resources?category=NEWS</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/financial-services-firm-envisions-a-cobol-less-future-by-collaborating-with-cloudframe-and-epam-as-a-partner</loc>
+  <loc>https://CloudFrame.com/resource/financial-services-firm-envisions-a-cobol-less-future-by-collaborating-with-CloudFrame-and-epam-as-a-partner</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/the-customer</loc>
+  <loc>https://CloudFrame.com/resource/the-customer</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/global---bank-finds-a-self-funding-approach-to-mainframe-modernization-with-gft-and-cloudframe</loc>
+  <loc>https://CloudFrame.com/resource/global---bank-finds-a-self-funding-approach-to-mainframe-modernization-with-gft-and-CloudFrame</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/why-modernization-projects-fail-and-how-to-make-it-a-success-series-10</loc>
+  <loc>https://CloudFrame.com/resource/why-modernization-projects-fail-and-how-to-make-it-a-success-series-10</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/why-modernization-is-hard-series-9</loc>
+  <loc>https://CloudFrame.com/resource/why-modernization-is-hard-series-9</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/why-modernization-is-hard-series-8</loc>
+  <loc>https://CloudFrame.com/resource/why-modernization-is-hard-series-8</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/why-modernization-is-hard-series-7</loc>
+  <loc>https://CloudFrame.com/resource/why-modernization-is-hard-series-7</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/modernization-challenges-db2-syntaxes</loc>
+  <loc>https://CloudFrame.com/resource/modernization-challenges-db2-syntaxes</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/why-modernization-is-hard-series-6</loc>
+  <loc>https://CloudFrame.com/resource/why-modernization-is-hard-series-6</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/why-modernization-is-hard-series-5</loc>
+  <loc>https://CloudFrame.com/resource/why-modernization-is-hard-series-5</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/why-modernization-is-hard-series-4</loc>
+  <loc>https://CloudFrame.com/resource/why-modernization-is-hard-series-4</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/Why-modernization-is--hard-series-3</loc>
+  <loc>https://CloudFrame.com/resource/Why-modernization-is--hard-series-3</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/why-modernization-is-hard-series-2</loc>
+  <loc>https://CloudFrame.com/resource/why-modernization-is-hard-series-2</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/why-modernization-is-hard-series-1</loc>
+  <loc>https://CloudFrame.com/resource/why-modernization-is-hard-series-1</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/cloudframes-intelligent-cobol-transformation-platform-is-bolstered-by-enhanced-partnership-and-investment-from-epam</loc>
+  <loc>https://CloudFrame.com/resource/CloudFrames-intelligent-cobol-transformation-platform-is-bolstered-by-enhanced-partnership-and-investment-from-epam</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/the-role-of-mainframe-data-in-a-hybrid-cloud-environment</loc>
+  <loc>https://CloudFrame.com/resource/the-role-of-mainframe-data-in-a-hybrid-cloud-environment</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/cloudframe-announces-hans-otharsson-as-chief-operating-officer</loc>
+  <loc>https://CloudFrame.com/resource/CloudFrame-announces-hans-otharsson-as-chief-operating-officer</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/cloudframe-wins-the-2021-digital-innovator-award-from-intellyx</loc>
+  <loc>https://CloudFrame.com/resource/CloudFrame-wins-the-2021-digital-innovator-award-from-intellyx</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resources?page=2</loc>
+  <loc>https://CloudFrame.com/resources?page=2</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/open-positions</loc>
+  <loc>https://CloudFrame.com/open-positions</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.64</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/shifting-cobol--compute-workload-gft-and-cloudframe-partner-to-reduce-mainframe-costs-now-available-on-youtube</loc>
+  <loc>https://CloudFrame.com/resource/shifting-cobol--compute-workload-gft-and-CloudFrame-partner-to-reduce-mainframe-costs-now-available-on-youtube</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.51</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/cobol-to--maintainable-java-innovations-that-expand-whats-possible-now-available-on-youtube</loc>
+  <loc>https://CloudFrame.com/resource/cobol-to--maintainable-java-innovations-that-expand-whats-possible-now-available-on-youtube</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.51</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/eei-and-cloudframe-partnership-announcement</loc>
+  <loc>https://CloudFrame.com/resource/eei-and-CloudFrame-partnership-announcement</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.51</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/cloudframe-named-as-one-of-five-top-insurtech-innovators</loc>
+  <loc>https://CloudFrame.com/resource/CloudFrame-named-as-one-of-five-top-insurtech-innovators</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.51</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/accenture-press-release-names-cloudframe</loc>
+  <loc>https://CloudFrame.com/resource/accenture-press-release-names-CloudFrame</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.51</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/cloudframe-secures-15-million-seed-financing-led-by-new-york-angels</loc>
+  <loc>https://CloudFrame.com/resource/CloudFrame-secures-15-million-seed-financing-led-by-new-york-angels</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.51</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/cloudframe-inc-names-roseann-palmieri-executive-chairperson</loc>
+  <loc>https://CloudFrame.com/resource/CloudFrame-inc-names-roseann-palmieri-executive-chairperson</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.51</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/5-companies-to-watch-at-this-years-fintech-innovation-lab-new-york</loc>
+  <loc>https://CloudFrame.com/resource/5-companies-to-watch-at-this-years-fintech-innovation-lab-new-york</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.51</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/forbes-mentions-cloudframe</loc>
+  <loc>https://CloudFrame.com/resource/forbes-mentions-CloudFrame</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.51</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/cloudframe-discover</loc>
+  <loc>https://CloudFrame.com/resource/CloudFrame-discover</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.51</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/cloudframes-intelligent-cobol-transformation-software-accelerates-the-migration-of-cobol-applications-to-cloud-ready-native-technologies</loc>
+  <loc>https://CloudFrame.com/resource/CloudFrames-intelligent-cobol-transformation-software-accelerates-the-migration-of-cobol-applications-to-cloud-ready-native-technologies</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.51</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resources?page=1</loc>
+  <loc>https://CloudFrame.com/resources?page=1</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.51</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/epam-case-study</loc>
+  <loc>https://CloudFrame.com/resource/epam-case-study</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.41</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/cloudframe-relocate-for-azure-cloudframe-inc</loc>
+  <loc>https://CloudFrame.com/resource/CloudFrame-relocate-for-azure-CloudFrame-inc</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.41</priority>
 </url>
 <url>
-  <loc>https://cloudframe.com/resource/cloudframe-platform-cloudframe-inc</loc>
+  <loc>https://CloudFrame.com/resource/CloudFrame-platform-CloudFrame-inc</loc>
   <lastmod>2024-10-04T06:11:04+00:00</lastmod>
   <priority>0.41</priority>
-</url>
-
-
-</urlset>
+</url></urlset>

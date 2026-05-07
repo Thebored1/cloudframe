@@ -11,6 +11,19 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
 
 <style>
+    html,
+    body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        max-width: none;
+        background-color: rgb(2, 6, 23);
+    }
+
+    body {
+        max-width: 100% !important;
+        margin: 0 !important;
+    }
     /* WATH DEMO : STYLING : M O D A L=========
     =========================================== */
     /* The Modal (background) */
@@ -124,5 +137,28 @@
 
     .border-primary {
         border-color: #0b62db;
+    }
+
+    .header-nav {
+        background: rgba(15, 23, 42, 0.85);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid rgba(30, 41, 59, 0.5);
+        box-shadow: none;
+    }
+
+    .site-container {
+        width: 100%;
+        max-width: 1280px;
+        margin-left: auto;
+        margin-right: auto;
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+
+    @media (min-width: 1024px) {
+        .site-container {
+            padding-left: 3rem;
+            padding-right: 3rem;
+        }
     }
 </style>

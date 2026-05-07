@@ -1,4 +1,15 @@
 @extends('website.layouts.main')
+@section('title', 'CloudFrame Privacy Policy')
+@section('meta_description', 'Read CloudFrame’s privacy policy and learn how we collect, use, and protect your information.')
+@section('canonical', 'https://CloudFrame.com/privacy-policy')
+@section('breadcrumbs')
+    @include('website.layouts.includes.breadcrumbs', [
+        'crumbs' => [
+            ['label' => 'Home', 'url' => route('home')],
+            ['label' => 'Privacy Policy']
+        ]
+    ])
+@endsection
 @section('css')
  <style>
     .paraTopGap:{
@@ -16,11 +27,11 @@
     <section class="mt-4">
         <div class="grid grid-cols-1 justify-items-center px-4" style="max-width: 1200px; margin: 0 auto; width: 100%;">
 
-            <p class="paraTopGap">Last updated March 21, 2022 – changed address [format appropriately — https://cloudframe.com/privacy-policy/]</p>
+            <p class="paraTopGap">Last updated March 21, 2022 – changed address [format appropriately — https://CloudFrame.com/privacy-policy/]</p>
 
-            <p class="paraTopGap" style="padding-top: 2rem;">Thank you for choosing to be part of our community at CloudFrame, Inc. (“Company”, “we”, “us”, or “our”). We are committed to protecting your personal information and your right to privacy. If you have any questions or concerns about this privacy notice, or our practices with regards to your personal information, please contact us at inquire@cloudframe.com.</p>
+            <p class="paraTopGap" style="padding-top: 2rem;">Thank you for choosing to be part of our community at CloudFrame, Inc. (“Company”, “we”, “us”, or “our”). We are committed to protecting your personal information and your right to privacy. If you have any questions or concerns about this privacy notice, or our practices with regards to your personal information, please contact us at inquire@CloudFrame.com.</p>
 
-            <p style="padding-top: 2rem;">When you visit our website https://www.cloudframe.com (the “Website“), and more generally, use any of our Product and Service Offerings (the “Offerings“, which include the Website), we appreciate that you are trusting us with your personal information. We take your privacy very seriously. In this privacy notice, we seek to explain to you in the clearest way possible what information we collect, how we use it and what rights you have in relation to it. We hope you take some time to read through it carefully, as it is important. If there are any terms in this privacy notice that you do not agree with, please discontinue use of our Offerings immediately.</p>
+            <p style="padding-top: 2rem;">When you visit our website https://www.CloudFrame.com (the “Website“), and more generally, use any of our Product and Service Offerings (the “Offerings“, which include the Website), we appreciate that you are trusting us with your personal information. We take your privacy very seriously. In this privacy notice, we seek to explain to you in the clearest way possible what information we collect, how we use it and what rights you have in relation to it. We hope you take some time to read through it carefully, as it is important. If there are any terms in this privacy notice that you do not agree with, please discontinue use of our Offerings immediately.</p>
 
             <p style="padding-top: 2rem;">This privacy notice applies to all information collected through our Offerings (which, as described above, includes our Website), as well as any related sales, marketing or events.</p>
 
@@ -68,7 +79,7 @@
                 <p style="padding: 2rem 0;">We use the information we collect or receive:</p>
                 <p style="padding-top: 1rem;">To facilitate account creation and logon process. If you choose to link your account with us to a third-party account (such as your Google or Facebook account), we use the information you allowed us to collect from those third parties to facilitate account creation and logon process for the performance of the contract.</p>
 
-                <p style="padding-top: 1rem;">To post testimonials. We post testimonials on our Website that may contain personal information. Prior to posting a testimonial, we will obtain your consent to use your name and the consent of the testimonial. If you wish to update, or delete your testimonial, please contact us at inquire@cloudframe.com and be sure to include your name, testimonial location, and contact information.</p>
+                <p style="padding-top: 1rem;">To post testimonials. We post testimonials on our Website that may contain personal information. Prior to posting a testimonial, we will obtain your consent to use your name and the consent of the testimonial. If you wish to update, or delete your testimonial, please contact us at inquire@CloudFrame.com and be sure to include your name, testimonial location, and contact information.</p>
 
                 <p style="padding-top: 1rem;">Request feedback. We may use your information to request feedback and to contact you about your use of our Website.</p>
                 <p style="padding-top: 1rem;">To enable user-to-user communications. We may use your information in order to enable user-to-user communications with each user’s consent.
@@ -100,7 +111,7 @@
                 <p style="padding-top: 1rem;">We have implemented appropriate technical and organizational security measures designed to protect the security of any personal information we process. However, despite our safeguards and efforts to secure your information, no electronic transmission over the Internet or information storage technology can be guaranteed to be 100% secure, so we cannot promise or guarantee that hackers, cybercriminals, or other unauthorized third parties will not be able to defeat our security, and improperly collect, access, steal, or modify your information. Although we have implemented organizational and technical security controls to protect your personal information, transmission of personal information to and from our Website is at your own risk. You should only access the Website within a secure environment.</p>
                 <p style="padding: 2rem 0; font-size: 1.5rem;">DO WE COLLECT INFORMATION FROM MINORS?</p>
                 <p style="padding-top: 1rem;">In Short:  We do not knowingly collect data from or market to children under 18 years of age.</p>
-                <p style="padding-top: 1rem;">We do not knowingly solicit data from or market to children under 18 years of age. By using the Website, you represent that you are at least 18 or that you are the parent or guardian of such a minor and consent to such minor dependent’s use of the Website. If we learn that personal information from users less than 18 years of age has been collected, we will deactivate the account and take reasonable measures to promptly delete such data from our records. If you become aware of any data we may have collected from children under age 18, please contact us at inquire@cloudframe.com.</p>
+                <p style="padding-top: 1rem;">We do not knowingly solicit data from or market to children under 18 years of age. By using the Website, you represent that you are at least 18 or that you are the parent or guardian of such a minor and consent to such minor dependent’s use of the Website. If we learn that personal information from users less than 18 years of age has been collected, we will deactivate the account and take reasonable measures to promptly delete such data from our records. If you become aware of any data we may have collected from children under age 18, please contact us at inquire@CloudFrame.com.</p>
                 <p style="padding: 2rem 0; font-size: 1.5rem;">WHAT ARE YOUR PRIVACY RIGHTS?</p>
                 <p style="padding-top: 1rem;">In Short:  You may review, change, or terminate your account at any time.</p>
                 <p style="padding-top: 1rem;">If you are resident in the European Economic Area and you believe we are unlawfully processing your personal information, you also have the right to complain to your local data protection supervisory authority. You can find their contact details here: https://ec.europa.eu/justice/data-protection/bodies/authorities/index_en.htm.</p>
@@ -116,13 +127,13 @@
                 <p style="padding-top: 1rem;">In Short:  Yes, we will update this notice as necessary to stay compliant with relevant laws.</p>
                 <p style="padding-top: 1rem;">We may update this privacy notice from time to time. The updated version will be indicated by an updated “Revised” date and the updated version will be effective as soon as it is accessible. If we make material changes to this privacy notice, we may notify you either by prominently posting a notice of such changes or by directly sending you a notification. We encourage you to review this privacy notice frequently to be informed of how we are protecting your information.</p>
                 <p style="padding: 2rem 0; font-size: 1.5rem;">HOW CAN YOU CONTACT US ABOUT THIS NOTICE?</p>
-                <p style="padding-top: 1rem;">If you have questions or comments about this notice, you may email us at inquire@cloudframe.com or by post to:</p>
+                <p style="padding-top: 1rem;">If you have questions or comments about this notice, you may email us at inquire@CloudFrame.com or by post to:</p>
                 <p style="padding: 1rem 0;">CloudFrame, Inc.</p>
                 <p style="padding: 1rem 0;">100 Overlook Center, 2nd Floor</p>
                 <p style="padding: 1rem 0;">Princeton, NJ 08540</p>
                 <p style="padding: 1rem 0; font-size: 1.5rem;">HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM YOU?</p>
 
-                <p style="padding-top: 1rem;">Based on the applicable laws of your country, you may have the right to request access to the personal information we collect from you, change that information, or delete it in some circumstances. To request to review, update, or delete your personal information, please contact us at: inquire@cloudframe.com. We will respond to your request within 30 days.</p>
+                <p style="padding-top: 1rem;">Based on the applicable laws of your country, you may have the right to request access to the personal information we collect from you, change that information, or delete it in some circumstances. To request to review, update, or delete your personal information, please contact us at: inquire@CloudFrame.com. We will respond to your request within 30 days.</p>
 
             </div>
 

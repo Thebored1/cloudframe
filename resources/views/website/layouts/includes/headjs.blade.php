@@ -37,4 +37,4 @@
 Old google analytics code (legacy) disabled on 23-05-2025 12:16 END --}}
 
 <script src="https://cdn.tailwindcss.com"></script>
-<script async src="https://knock2-backend-2ba4792164c3.herokuapp.com/install/cloudframe_com"></script>
+<script async src="https://knock2-backend-2ba4792164c3.herokuapp.com/install/CloudFrame_com"></script>

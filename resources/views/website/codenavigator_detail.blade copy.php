@@ -92,9 +92,9 @@
                     Date: 03 Sep, 2025
                     Ref: Elango
                     Changes: Change link from mac boyle to jonathan morris
-                    Og: <a href="https://calendly.com/cloudframe-introduction-mac-boyle/30min" class="border border-gray-600 px-10 py-2 lg:px-20 rounded-full text-base font-['Poppins'] text-black-600s hover:bg-black hover:text-white transition">Arrange a Demo</a>
+                    Og: <a href="https://calendly.com/CloudFrame-introduction-mac-boyle/30min" class="border border-gray-600 px-10 py-2 lg:px-20 rounded-full text-base font-['Poppins'] text-black-600s hover:bg-black hover:text-white transition">Arrange a Demo</a>
                 -->
-                <a href="https://calendly.com/jonathan-morris-cloudframe/30min" class="border border-gray-600 px-10 py-2 lg:px-20 rounded-full text-base font-['Poppins'] text-black-600s hover:bg-black hover:text-white transition">Arrange a Demo</a>
+                <a href="https://calendly.com/jonathan-morris-CloudFrame/30min" class="border border-gray-600 px-10 py-2 lg:px-20 rounded-full text-base font-['Poppins'] text-black-600s hover:bg-black hover:text-white transition">Arrange a Demo</a>
             </div>
         </div>
     </section>

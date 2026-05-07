@@ -1,6 +1,17 @@
 @extends('website.layouts.main')
 
 {{-- @section('headercolor', 'text-black-600') --}}
+@section('title', 'CloudFrame Help')
+@section('meta_description', 'Get help and resources for CloudFrame products and mainframe modernization initiatives.')
+@section('canonical', 'https://CloudFrame.com/help')
+@section('breadcrumbs')
+    @include('website.layouts.includes.breadcrumbs', [
+        'crumbs' => [
+            ['label' => 'Home', 'url' => route('home')],
+            ['label' => 'Help']
+        ]
+    ])
+@endsection
 @section('content')
     <!-- Main Content -->
 <div class="bg-gray-100">
@@ -133,7 +144,7 @@
             </p> --}}
 
             <button class="mt-4 px-10 py-2 border border-white rounded-full  font-[poppins] hover:bg-white hover:text-black transition">
-                <a href="https://calendly.com/cloudframe-introduction-mac-boyle/30min">
+                <a href="https://calendly.com/CloudFrame-introduction-mac-boyle/30min">
                     <p class="px-10">Arrange a Demo</p>
                 </a>
             </button>

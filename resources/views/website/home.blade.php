@@ -1,35 +1,62 @@
-@extends('website.layouts.main')
+﻿@extends('website.layouts.main')
 
 @section('title', 'Mainframe Modernization & COBOL Transformation | CloudFrame')
-@section('canonical', 'https://cloudframe.com/')
 @section('meta_description', 'Modernize COBOL and mainframe applications with CloudFrame’s deterministic transformation platform. Reduce risk, lower MIPS costs, and move to Java and cloud with confidence.')
-
+@section('canonical', 'https://cloudframe.com/')
 @section('schema')
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "CloudFrame",
-  "url": "https://cloudframe.com/",
-  "logo": "https://cloudframe.com/website/assets/cf_og_image.png",
-  "sameAs": [
-    "https://www.linkedin.com/company/cloudframe-inc",
-    "https://twitter.com/cloudframe"
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org/", 
-  "@type": "BreadcrumbList", 
-  "itemListElement": [{
-    "@type": "ListItem", 
-    "position": 1, 
-    "name": "Home",
-    "item": "https://cloudframe.com/"  
-  }]
-}
-</script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "Organization",
+                    "name": "CloudFrame",
+                    "url": "https://cloudframe.com/",
+                    "logo": "https://cloudframe.com/website/assets/CF-Logo-White-Blue%20(2).webp"
+                },
+                {
+                    "@type": "FAQPage",
+                    "mainEntity": [
+                        {
+                            "@type": "Question",
+                            "name": "What does CloudFrame do?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "CloudFrame modernizes COBOL and mainframe applications into maintainable, performant Java and cloud-ready architectures with deterministic precision."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "Which systems does CloudFrame modernize?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "CloudFrame focuses on enterprise COBOL and mainframe portfolios, helping teams understand, document, and transform legacy applications."
+                            }
+                        },
+                        {
+                            "@type": "Question",
+                            "name": "How does CloudFrame reduce modernization risk?",
+                            "acceptedAnswer": {
+                                "@type": "Answer",
+                                "text": "CloudFrame combines deterministic models with automation to reduce uncertainty, accelerate delivery, and maintain functional equivalence during transformation."
+                            }
+                        }
+                    ]
+                },
+                {
+                    "@type": "BreadcrumbList",
+                    "itemListElement": [
+                        {
+                            "@type": "ListItem",
+                            "position": 1,
+                            "name": "Home",
+                            "item": "https://cloudframe.com/"
+                        }
+                    ]
+                }
+            ]
+        }
+    </script>
 @endsection
 
 @section('css')
@@ -129,29 +156,98 @@
         .node-pulse {
             animation: pulse-glow 3s ease-in-out infinite;
         }
+
+        .hero-marquee {
+            position: relative;
+            overflow: hidden;
+            border-top: 1px solid rgba(148, 163, 184, 0.2);
+            border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+            background: rgba(2, 6, 23, 0.65);
+        }
+
+        .hero-marquee-secondary {
+            background: rgba(15, 23, 42, 0.55);
+            margin-top: 8px;
+            border-top: none;
+            border-bottom: none;
+        }
+
+        .hero-marquee-secondary::before,
+        .hero-marquee-secondary::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 140px;
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .hero-marquee-secondary::before {
+            left: 0;
+            background: linear-gradient(to right, rgba(2, 6, 23, 1), rgba(2, 6, 23, 0));
+        }
+
+        .hero-marquee-secondary::after {
+            right: 0;
+            background: linear-gradient(to left, rgba(2, 6, 23, 1), rgba(2, 6, 23, 0));
+        }
+
+        .hero-marquee-track {
+            --marquee-gap: 1.75rem;
+            display: inline-flex;
+            align-items: center;
+            width: max-content;
+            min-width: max-content;
+            white-space: nowrap;
+            animation: hero-marquee 30s linear infinite;
+            gap: var(--marquee-gap);
+        }
+
+        @keyframes hero-marquee {
+            0% {
+                transform: translateX(0);
+            }
+            100% {
+                transform: translateX(calc(-50% - (var(--marquee-gap) / 2)));
+            }
+        }
+
+        @keyframes marquee-blink-blue-white {
+            0% {
+                color: #60a5fa;
+            }
+            50% {
+                color: #ffffff;
+            }
+            100% {
+                color: #60a5fa;
+            }
+        }
+
+        .marquee-blink-text {
+            animation: marquee-blink-blue-white 1.6s ease-in-out infinite;
+        }
+
+        #vanta-hero {
+            transform: translateX(22%);
+        }
+
+        @media (max-width: 767px) {
+            #vanta-hero {
+                transform: translateX(0);
+            }
+        }
     </style>
 @endsection
 
 @section('content')
     {{-- <section class="relative min-h-screen pt-32 pb-20 overflow-hidden"> --}}
-    <section class="relative pt-32 pb-32 overflow-hidden bg-gradient-to-br from-[#1a2332] via-[#0f1a2e] to-[#0b1525] text-white">
-        <!-- Animated gradient mesh -->
-        <div class="absolute inset-0">
-            <div class="absolute -top-40 -left-40 w-[500px] h-[500px] bg-gradient-to-r from-blue-500/30 to-cyan-500/30 rounded-full blur-3xl animate-pulse"></div>
-            <div class="absolute top-1/2 right-0 w-[400px] h-[400px] bg-gradient-to-r from-purple-500/20 to-pink-500/20 rounded-full blur-3xl animate-spin"></div>
-            <div class="absolute bottom-0 left-1/3 w-[600px] h-[600px] bg-gradient-to-r from-cyan-400/10 to-blue-400/10 rounded-full blur-3xl animate-pulse"></div>
-        </div>
-
-        <div class="absolute top-0 right-0 w-full h-full z-0 overflow-hidden">
-            <video class="w-full h-full object-cover opacity-60 lg:opacity-100" autoplay muted loop playsinline id="myvideo">
-                <source src="{{ asset('website/assets/videos/home_hero_bg.mp4') }}" type="video/mp4" />
-            </video>
-        </div>
-
-        <div class="absolute top-0 right-0 w-full h-full z-0 overflow-hidden" style="background-color: black; opacity:0.5"></div>
+    <section class="relative pt-32 pb-32 overflow-hidden text-white bg-black">
+        <div id="vanta-hero" class="absolute inset-0 z-0"></div>
 
         <!-- Hero content -->
-        <div class="container mx-auto px-6 lg:px-12 relative z-10">
+        <div class="site-container relative z-10">
             {{-- <span class="text-xs uppercase tracking-[0.2em] text-blue-300/80 font-medium mt-8">CloudFrame | CodeNavigator</span> --}}
             <span class="text-base tracking-[0.2em] font-medium mt-8">cloud<span class="text-primary">frame</span> | Home</span>
             {{-- <h1 class="text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mt-8">
@@ -159,11 +255,13 @@
                 with <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Deterministic Precision</span>
             </h1> --}}
             <div class="max-w-4xl">
-                <h1 class="text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mt-8 mb-4">
-                    Modernize Mainframe Applications with<br />
-                    <span class="text-primary">Confidence</span> and <span class="text-primary">Velocity</span>
+                <h1 class="text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mt-8 mb-4" style="text-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);">
+                    <span class="block sm:whitespace-nowrap">Modernize Mainframe Applications</span>
+                    <span class="block sm:whitespace-nowrap">with <span class="text-primary">Confidence</span> and <span class="text-primary">Velocity</span></span>
                 </h1>
-                <p class="text-base md:text-xl text-slate-300 leading-relaxed">Understand your mainframe application portfolio. Transform COBOL assets to maintainable, performant and cloud-ready Java.</p>
+                <p class="text-base md:text-xl text-slate-300 leading-relaxed" style="text-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);">
+                    Understand your mainframe application portfolio. Transform COBOL assets to maintainable, performant and cloud-ready Java.
+                </p>
             </div>
             <div class="max-w-lg mt-12">
                 <div class="grid sm:grid-cols-2 gap-8 text-center">
@@ -183,7 +281,25 @@
                 </div>
             </div>
         </div>
+
     </section>
+    <div class="hero-marquee hero-marquee-secondary">
+        <div class="site-container py-4">
+            <div class="hero-marquee-track text-base md:text-lg text-slate-100">
+                @for ($i = 0; $i < 8; $i++)
+                    <a href="{{ route('isgAwards') }}" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center gap-2 hover:text-blue-200 marquee-blink-text">
+                        <span>
+                            CloudFrame recognized as Rising Star in latest ISG Report
+                        </span>
+                        <svg class="w-4 h-4 text-primary group-hover:text-white marquee-blink-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 5h6m0 0v6m0-6L10 14"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M5 19h10a2 2 0 0 0 2-2V9"></path>
+                        </svg>
+                    </a>
+                @endfor
+            </div>
+        </div>
+    </div>
     @if(0==1)
     <section class="relative pt-32 pb-20 overflow-hidden">
         <!-- Background Elements -->
@@ -199,7 +315,7 @@
                 <p class="text-xl md:text-2xl text-slate-300 leading-relaxed">Understand your mainframe application portfolio. Transform COBOL assets to maintainable, performant and cloud-ready Java.</p>
             </div><!-- CTAs --> --}}
             <div class="text-center max-w-4xl mx-auto mb-12">
-                <h1 id="hero-title" class="heading-font text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-primary mb-4">Modernize Mainframe Applications with <span class="text-primary">Confidence</span> and <span class="text-primary">Velocity</span></h1>
+                <h1 id="hero-title" class="heading-font text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-primary mb-4">Modernize with <span class="text-primary">Confidence</span> and <span class="text-primary">Velocity</span></h1>
                 <p class="text-base md:text-base text-slate-300 leading-relaxed">Understand your mainframe application portfolio. Transform COBOL assets to maintainable, performant and cloud-ready Java.</p>
             </div><!-- CTAs -->
             {{-- <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-8"> --}}
@@ -226,7 +342,7 @@
     </section>
     @endif
     <!-- Atlas & CodeNavigator Graphic -->
-    <section class="relative py-0">
+    <section class="relative pt-20 pb-0">
         <div class="max-w-5xl mx-auto px-6">
             <div class="text-center mb-6">
                 <h2 class="heading-font text-3xl md:text-4xl font-bold mb-4">Cloudframe Modernization Suite</h2>
@@ -594,7 +710,100 @@
             </div>
         </div>
     </section>
+    @include('website.layouts.includes.internal-links', [
+        'links' => [
+            ['label' => 'Atlas', 'url' => route('atlas')],
+            ['label' => 'CodeNavigator', 'url' => route('codeNavigatorDetail')],
+            ['label' => 'Modernization Suite', 'url' => route('product')],
+            ['label' => 'About Us', 'url' => route('about')],
+            ['label' => 'Partners', 'url' => route('partners')]
+        ]
+    ])
+@endsection
+
+@section('head-js')
+    <link rel="preload" as="script" href="/js/three.min.js">
+    <link rel="preload" as="script" href="/js/vanta.rings.min.js">
+    <script defer src="/js/three.min.js"></script>
+    <script defer src="/js/vanta.rings.min.js"></script>
 @endsection
 
 @section('js')
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.VANTA && window.VANTA.RINGS) {
+                const vantaHero = window.VANTA.RINGS({
+                    el: "#vanta-hero",
+                    mouseControls: true,
+                    touchControls: false,
+                    gyroControls: false,
+                    minHeight: 200.0,
+                    minWidth: 200.0,
+                    scale: 1.0,
+                    scaleMobile: 1.0,
+                    backgroundColor: 0x000000,
+                    color: 0x0ea5e9
+                });
+
+                const baseOnUpdate = typeof vantaHero.onUpdate === "function"
+                    ? vantaHero.onUpdate.bind(vantaHero)
+                    : null;
+                const speedBoost = 2.4;
+                const ringSpeeds = (vantaHero.rings || []).map((ring) => {
+                    const boosted = ring.speed * speedBoost;
+                    ring.speed = boosted;
+                    return boosted;
+                });
+                const decelDuration = 10000;
+                let decelStart = null;
+                let decelDone = false;
+
+                const cameraOnlyUpdate = function () {
+                    let delta;
+                    const cam = this.camera;
+                    if (Math.abs(cam.tx - cam.position.x) > 0.01) {
+                        delta = cam.tx - cam.position.x;
+                        cam.position.x += 0.02 * delta;
+                    }
+                    if (Math.abs(cam.ty - cam.position.y) > 0.01) {
+                        delta = cam.ty - cam.position.y;
+                        cam.position.y += 0.02 * delta;
+                    }
+                    cam.lookAt(new window.THREE.Vector3(0, 25, 7));
+                    cam.near = Math.max(0.5 * cam.position.z - 20, 1);
+                    cam.updateProjectionMatrix();
+                };
+
+                vantaHero.onUpdate = function () {
+                    if (decelStart !== null && this.rings) {
+                        const elapsed = performance.now() - decelStart;
+                        const t = Math.min(elapsed / decelDuration, 1);
+                        const factor = 1 - t;
+                        this.rings.forEach((ring, idx) => {
+                            ring.speed = (ringSpeeds[idx] || 0) * factor;
+                        });
+                    }
+
+                    if (baseOnUpdate) {
+                        baseOnUpdate();
+                    }
+
+                    if (!decelDone && decelStart !== null && performance.now() - decelStart >= decelDuration) {
+                        decelDone = true;
+                        this.rings && this.rings.forEach((ring) => {
+                            ring.speed = 0;
+                        });
+                        this.onUpdate = cameraOnlyUpdate;
+                    }
+                };
+
+                setTimeout(() => {
+                    if (!vantaHero || !window.THREE) {
+                        return;
+                    }
+                    decelStart = performance.now();
+                }, 5000);
+            }
+        });
+    </script>
 @endsection

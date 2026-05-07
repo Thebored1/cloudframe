@@ -65,7 +65,7 @@
                         </div>
     
                         <button onclick="toggleAccordion('accordionn3', 'togglee3')" class="w-full flex justify-between items-center border-b border-white backdrop-blur-md py-5">
-                            <h2 class=" text-lg md:text-2xl font-[Manrope] font-medium">Why Cloudframe is The Answer</h2>
+                            <h2 class=" text-lg md:text-2xl font-[Manrope] font-medium">Why CloudFrame is The Answer</h2>
                             <span id="togglee3" class="text-5xl font-['Manrope']">+</span>
                         </button>
                         <div id="accordionn3" class="overflow-hidden max-h-0 transition-all duration-500 ease-in-out bg-opacity-60 backdrop-blur-md px-4">
@@ -105,7 +105,7 @@
             </p>
     
             <button class="mt-14 px-10 py-2 mb-10 border border-gray-800 rounded-full  font-[poppins] hover:bg-black hover:text-white transition">
-                <a href="https://calendly.com/cloudframe-introduction-mac-boyle/30min">
+                <a href="https://calendly.com/CloudFrame-introduction-mac-boyle/30min">
                     <p class="px-10">Arrange a Demo</p>
                 </a>
             </button>

@@ -2,20 +2,30 @@
 
 @section('title', 'COBOL to Java Modernization Platform | CodeNavigator')
 @section('meta_description', 'CodeNavigator transforms COBOL applications into modern Java architectures with deterministic precision—reducing mainframe costs and accelerating cloud modernization.')
-
+@section('canonical', 'https://CloudFrame.com/CodeNavigator')
 @section('schema')
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org/",
-  "@type": "Product",
-  "name": "CloudFrame CodeNavigator",
-  "description": "CodeNavigator transforms COBOL applications into modern Java architectures with deterministic precision.",
-  "brand": {
-    "@type": "Brand",
-    "name": "CloudFrame"
-  }
-}
-</script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Product",
+            "name": "CodeNavigator",
+            "brand": {
+                "@type": "Organization",
+                "name": "CloudFrame"
+            },
+            "url": "https://CloudFrame.com/CodeNavigator",
+            "description": "CodeNavigator transforms COBOL applications into modern Java architectures with deterministic precision."
+        }
+    </script>
+@endsection
+
+@section('breadcrumbs')
+    @include('website.layouts.includes.breadcrumbs', [
+        'crumbs' => [
+            ['label' => 'Home', 'url' => route('home')],
+            ['label' => 'CodeNavigator']
+        ]
+    ])
 @endsection
 
 @section('css')
@@ -90,7 +100,7 @@
             </div>
 
             <!-- Hero content -->
-            <div class="container mx-auto px-6 lg:px-12 relative z-10">
+            <div class="site-container relative z-10">
                 {{-- <span class="text-xs uppercase tracking-[0.2em] text-blue-300/80 font-medium mt-8">CloudFrame | CodeNavigator</span> --}}
                 <span class="text-base tracking-[0.2em] font-medium mt-8">cloud<span class="text-primary">frame</span> | CodeNavigator</span>
                 {{-- <h1 class="text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mt-8">
@@ -98,7 +108,8 @@
                     with <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Deterministic Precision</span>
                 </h1> --}}
                 <h1 class="text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mt-8">
-                    Deterministic <span class="text-primary">COBOL to Java</span> Modernization
+                    Deterministic COBOL to Java<br />
+                    <span class="text-primary">Modernization</span>
                 </h1>
                 <div class="max-w-lg mt-12">
                     <div class="grid sm:grid-cols-2 gap-8 text-center">
@@ -158,15 +169,15 @@
                 </div>
 
                 <!-- Hero content -->
-                <div class="container mx-auto px-6 lg:px-12 relative z-10">
+                <div class="site-container relative z-10">
                     <span class="text-xs uppercase tracking-[0.2em] text-blue-300/80 font-medium">CloudFrame | CodeNavigator</span>
                     {{-- <h1 class="text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mt-8">
                         Transform COBOL to Java<br />
                         with <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Deterministic Precision</span>
                     </h1> --}}
                     <h1 class="text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mt-8">
-                        Transform COBOL to Java<br />
-                        with <span class="text-primary">Deterministic Precision</span>
+                        Deterministic COBOL to Java<br />
+                        <span class="text-primary">Modernization</span>
                     </h1>
                     <div class="max-w-lg mt-12">
                         <div class="grid sm:grid-cols-2 gap-8 text-center">
@@ -190,15 +201,15 @@
         @endif
 
         {{-- <section class="relative min-h-[720px] max-h-[820px] h-screen flex items-center overflow-hidden bg-gradient-to-br from-[#2C2C34] via-[#1a2332] to-[#0f1a2e] text-white">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="grid lg:grid-cols-[60%_40%] gap-12 items-center">
                     <div class="space-y-6 z-10" style="opacity: 1; transform: none">
                         <div class="inline-block" style="opacity: 1">
                             <span class="text-xs uppercase tracking-[0.2em] text-blue-300/80 font-medium">CloudFrame | CodeNavigator</span>
                         </div>
                         <h1 class="text-5xl lg:text-6xl xl:text-7xl leading-tight" style="opacity: 1; transform: none">
-                            Transform<br />COBOL to Java<br />with
-                            <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Deterministic Precision</span>
+                            Deterministic<br />COBOL to Java<br />
+                            <span class="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">Modernization</span>
                         </h1>
                         <div class="flex flex-wrap gap-4" style="opacity: 1; transform: none">
                             <button data-slot="button" class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg:not([class*='size-'])]:size-4 shrink-0 [&amp;_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive h-10 rounded-md has-[&gt;svg]:px-4 bg-blue-600 hover:bg-blue-700 text-white px-8 py-6 text-base group">
@@ -218,7 +229,7 @@
                             CodeNavigator
                         </div>
                         <div class="relative rounded-xl overflow-hidden shadow-2xl border border-blue-500/20" style="transform: translateY(-0.238552px)">
-                            <img src="https://images.unsplash.com/photo-1641567535859-c58187ac4954?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBjb2RlJTIwaW50ZXJmYWNlJTIwZGFzaGJvYXJkfGVufDF8fHx8MTc3MTU0MDE5NHww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080&amp;utm_source=figma&amp;utm_medium=referral" alt="CodeNavigator Interface" class="w-full h-auto rounded-xl" />
+                            <img src="https://images.unsplash.com/photo-1641567535859-c58187ac4954?crop=entropy&amp;cs=tinysrgb&amp;fit=max&amp;fm=jpg&amp;ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBjb2RlJTIwaW50ZXJmYWNlJTIwZGFzaGJvYXJkfGVufDF8fHx8MTc3MTU0MDE5NHww&amp;ixlib=rb-4.1.0&amp;q=80&amp;w=1080&amp;utm_source=figma&amp;utm_medium=referral" alt="CodeNavigator interface showing automated COBOL to Java transformation for mainframe modernization" class="w-full h-auto rounded-xl" />
                             <div class="absolute inset-0 bg-gradient-to-t from-blue-900/40 via-transparent to-transparent"></div>
                             <div class="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-blue-400 to-transparent"></div>
                         </div>
@@ -236,7 +247,7 @@
         </section> --}}
 
         <section class="py-20">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="grid lg:grid-cols-2 gap-12 items-center">
                     <div class="space-y-6">
                         <h2 class="text-3xl lg:text-4xl font-semibold">
@@ -343,7 +354,7 @@
             </div>
         </section>
         {{-- <section class="bg-[#2C2C34] py-20 text-white">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-6xl mx-auto space-y-12">
                     <div class="grid md:grid-cols-3 gap-6">
                         <div class="bg-gradient-to-br from-blue-900/50 to-blue-950/50 border border-blue-700/30 rounded-xl p-8 hover:border-blue-600/50 transition-all hover:shadow-lg hover:shadow-blue-900/20" style="opacity: 1; transform: none">
@@ -427,7 +438,7 @@
                     <div class="text-center mb-20">
                         <div class="inline-block p-[1px] rounded-full bg-gradient-to-r from-transparent via-blue-500/50 to-transparent mb-8">
                             <div class="px-6 py-2 rounded-full bg-[#0a1120] backdrop-blur-xl">
-                                <img src="{{ asset('website/assets/images/full_logo_blue_white.webp') }}" alt="CodeNavigator Logo" class="h-8 w-auto opacity-90" />
+                                <img src="{{ asset('website/assets/images/full_logo_blue_white.webp') }}" alt="CodeNavigator COBOL modernization platform by CloudFrame" class="h-8 w-auto opacity-90" />
                             </div>
                         </div>
                         <h2 class="text-4xl lg:text-5xl font-black tracking-tight mb-8 bg-clip-text text-transparent bg-gradient-to-b from-white via-slate-200 to-slate-500">
@@ -587,7 +598,7 @@
         </section> --}}
 
         <section class="py-20 border-t border-slate-800/50" id="mission_critical_section">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-6xl mx-auto">
                     <div class="flex justify-center mb-12">
                         <img src="{{ asset('website/assets/images/full_logo_blue_white.webp') }}" alt="CodeNavigator COBOL modernization platform by CloudFrame" class="h-12 lg:h-16 w-auto" />
@@ -754,11 +765,11 @@
         </section>
 
         {{-- <section class="py-24 border-t border-slate-800/50 bg-[#0a1120] text-white">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-6xl mx-auto">
 
                     <div class="flex justify-center mb-12">
-                        <img src="{{ asset('website/assets/images/full_logo_blue_white.webp') }}" alt="CodeNavigator Logo" class="h-12 lg:h-16 w-auto" />
+                        <img src="{{ asset('website/assets/images/full_logo_blue_white.webp') }}" alt="CodeNavigator COBOL modernization platform by CloudFrame" class="h-12 lg:h-16 w-auto" />
                     </div>
 
                     <h2 class="text-3xl lg:text-5xl font-bold text-center mb-10 tracking-tight">
@@ -886,7 +897,7 @@
         </section> --}}
 
         {{-- <section class="py-20 border-t border-slate-800/50">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-4xl mx-auto text-center space-y-6">
                     <h2 class="text-3xl lg:text-4xl font-bold">
                         Built for Measurable Modernization
@@ -905,7 +916,7 @@
         </section> --}}
 
         <section class="py-8 text-white border-t border-slate-800/50">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-3xl mx-auto text-center space-y-8">
                     <h2 class="text-3xl lg:text-4xl font-bold">
                         Ready to Modernize?
@@ -925,7 +936,7 @@
         </section>
 
         <section class="py-20">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-6xl mx-auto space-y-16">
                     <h2 class="text-3xl lg:text-4xl text-center font-bold">
                         Why Choose CodeNavigator
@@ -954,7 +965,7 @@
                             </svg>
                         </div> --}}
                         <div class="rounded-xl h-64 overflow-hidden flex items-center justify-center">
-                            <img src="{{ asset('website/assets/images/functional_equivalence_and_numeric_precision.webp') }}" alt="CodeNavigator interface showing automated COBOL to Java transformation for mainframe modernization">
+                            <img src="{{ asset('website/assets/images/functional_equivalence_and_numeric_precision.webp') }}" alt="">
                         </div>
                     </div>
                     <div class="grid lg:grid-cols-2 gap-12 items-center">
@@ -1060,7 +1071,7 @@
             </div>
         </section>
         <section class="py-20">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-4xl mx-auto">
                     <div class="glass-card rounded-2xl p-12 border border-violet-500/20">
                         {{-- <div class="bg-white rounded-2xl p-12 shadow-sm border border-gray-200"> --}}
@@ -1093,7 +1104,7 @@
         </section>
 
         {{-- <section class="py-20 border-t border-slate-800/50">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-6xl mx-auto">
                     <div class="text-center mb-16 space-y-3">
                         <h2 class="text-3xl lg:text-4xl font-bold">
@@ -1262,7 +1273,7 @@
         </section> --}}
 
         {{-- <section class="py-24 bg-[#0a1120] text-white border-t border-slate-800">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-6xl mx-auto">
                     <div class="text-center mb-20">
                         <h2 class="text-3xl lg:text-5xl font-extrabold tracking-tight mb-4">
@@ -1386,7 +1397,7 @@
         </section> --}}
 
         <section class="py-20 border-t border-slate-800/50">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-6xl mx-auto">
                     <div class="text-center mb-16 space-y-3">
                         <h2 class="text-3xl lg:text-4xl font-bold tracking-tight">
@@ -1525,7 +1536,7 @@
         </section>
 
         <section class="py-20 border-t border-slate-800/50">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-6xl mx-auto">
                     <h2 class="text-3xl lg:text-4xl font-bold text-center mb-12">
                         Resources
@@ -1595,7 +1606,7 @@
             </div>
         </section>
         <section class="py-20 text-white border-t border-slate-800/50">
-            <div class="container mx-auto px-6 lg:px-12">
+            <div class="site-container">
                 <div class="max-w-3xl mx-auto text-center space-y-8">
                     <h2 class="text-3xl lg:text-4xl font-bold">
                         Modernize Now with CodeNavigator
@@ -1641,6 +1652,15 @@
             <!-- <iframe src="https://youtu.be/3a9WcQir958" id="videoPlayer" width="100%" height="400" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe> -->
         </div>
     </div>
+    @include('website.layouts.includes.internal-links', [
+        'links' => [
+            ['label' => 'Atlas', 'url' => route('atlas')],
+            ['label' => 'Modernization Suite', 'url' => route('product')],
+            ['label' => 'Home', 'url' => route('home')],
+            ['label' => 'Partners', 'url' => route('partners')],
+            ['label' => 'About Us', 'url' => route('about')]
+        ]
+    ])
 @endsection
 
 @section('js')
