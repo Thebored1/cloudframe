@@ -37,14 +37,6 @@ return [
 
     'mailers' => [
 
-        'microsoft-graph' => [
-            'transport'       => 'microsoft-graph',
-            'tenant'          => env('MAIL_MSGRAPH_TENANT', 'common'),
-            'client'          => env('MAIL_MSGRAPH_CLIENT'),
-            'secret'          => env('MAIL_MSGRAPH_SECRET'),
-            'saveToSentItems' => env('MAIL_MSGRAPH_SAVE_TO_SENT_ITEMS', false)
-        ],
-
         'smtp' => [
             'transport' => 'smtp',
             'url' => env('MAIL_URL'),
