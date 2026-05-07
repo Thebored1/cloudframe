@@ -11,77 +11,37 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('pages', function (Blueprint $table) {
-            $table->id();
-            $table->string('name')->nullable();
-            $table->string('slug')->nullable();
-            $table->timestamps();
-        });
+        if (!Schema::hasTable('videos')) {
+            Schema::create('videos', function (Blueprint $table) {
+                $table->id();
+                $table->string('url')->nullable();
+                $table->timestamps();
+            });
+        }
 
-        Schema::create('categories', function (Blueprint $table) {
-            $table->id();
-            $table->string('name');
-            $table->string('slug')->nullable();
-            $table->foreignId('parent_category_id')->nullable();
-            $table->text('description')->nullable();
-            $table->string('image')->nullable();
-            $table->foreignId('created_by')->nullable();
-            $table->timestamps();
-            $table->softDeletes();
-        });
+        if (!Schema::hasTable('page_categories')) {
+            Schema::create('page_categories', function (Blueprint $table) {
+                $table->id();
+                $table->foreignId('page_id');
+                $table->foreignId('category_id');
+            });
+        }
 
-        Schema::create('tags', function (Blueprint $table) {
-            $table->id();
-            $table->string('name');
-            $table->string('slug')->nullable();
-            $table->text('description')->nullable();
-            $table->foreignId('created_by')->nullable();
-            $table->timestamps();
-            $table->softDeletes();
-        });
+        if (!Schema::hasTable('post_categories')) {
+            Schema::create('post_categories', function (Blueprint $table) {
+                $table->id();
+                $table->foreignId('post_id');
+                $table->foreignId('category_id');
+            });
+        }
 
-        Schema::create('posts', function (Blueprint $table) {
-            $table->id();
-            $table->string('title');
-            $table->string('slug')->nullable();
-            $table->string('image')->nullable();
-            $table->string('pdf')->nullable();
-            $table->longText('body')->nullable();
-            $table->longText('body_text')->nullable();
-            $table->dateTime('create_datetime')->nullable();
-            $table->text('description')->nullable();
-            $table->text('meta_keywords')->nullable();
-            $table->text('meta_description')->nullable();
-            $table->boolean('status')->default(false);
-            $table->boolean('is_press_release')->default(false);
-            $table->foreignId('created_by')->nullable();
-            $table->timestamps();
-            $table->softDeletes();
-        });
-
-        Schema::create('videos', function (Blueprint $table) {
-            $table->id();
-            $table->string('url')->nullable();
-            $table->timestamps();
-        });
-
-        Schema::create('page_categories', function (Blueprint $table) {
-            $table->id();
-            $table->foreignId('page_id');
-            $table->foreignId('category_id');
-        });
-
-        Schema::create('post_categories', function (Blueprint $table) {
-            $table->id();
-            $table->foreignId('post_id');
-            $table->foreignId('category_id');
-        });
-
-        Schema::create('post_tags', function (Blueprint $table) {
-            $table->id();
-            $table->foreignId('post_id');
-            $table->foreignId('tag_id');
-        });
+        if (!Schema::hasTable('post_tags')) {
+            Schema::create('post_tags', function (Blueprint $table) {
+                $table->id();
+                $table->foreignId('post_id');
+                $table->foreignId('tag_id');
+            });
+        }
     }
 
     /**

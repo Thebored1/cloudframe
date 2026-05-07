@@ -914,8 +914,8 @@
                 ['label' => 'CodeNavigator', 'url' => route('codeNavigatorDetail')],
                 ['label' => 'Atlas', 'url' => route('atlas')],
                 ['label' => 'About Us', 'url' => route('about')],
-                ['label' => 'Team', 'url' => route('team')]
-            ]
-        ])
+                ]
+                ])
+                <!-- ['label' => 'Team', 'url' => route('team')] -->
     </div>
 @endsection
