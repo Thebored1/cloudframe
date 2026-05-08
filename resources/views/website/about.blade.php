@@ -748,7 +748,7 @@
                     </div>
                     <div class="group">
                         <div class="relative overflow-hidden rounded-xl bg-[#0d1d35] aspect-square mb-6 border border-blue-900/30">
-                            <img class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-105" src="{{ asset('website/assets/team/UvaisWS3.webp') }}" alt="Mohamed Uvais">
+                            <img class="w-full h-full object-cover object-top grayscale group-hover:grayscale-0 transition-all duration-500 scale-100 group-hover:scale-105" src="{{ asset('website/assets/team/UvaisWS.webp') }}" alt="Mohamed Uvais">
                         </div>
                         <div class="flex justify-between items-start">
                             <div class="pr-4">
@@ -878,7 +878,8 @@
                 </div>
             </div>
             <div class="flex flex-col items-center text-center">
-                <div class="mb-4 overflow-hidden rounded-lg w-full aspect-square max-w-sm bg-gray-800"><img src="blob:https://212162df-27de-48f7-bc41-863316f3c305-v2-figmaiframepreview.figma.site/4384cfe2-486f-45f0-8207-9a2c3945481f#filename=565bcd6aabeb1e87ff3cdd6565582a5307214b59.png" alt="John Winquist" class="w-full h-full object-cover grayscale"></div>
+                <div class="mb-4 overflow-hidden rounded-lg w-full aspect-square max-w-sm bg-gray-800">
+                    <img src="blob:https://212162df-27de-48f7-bc41-863316f3c305-v2-figmaiframepreview.figma.site/4384cfe2-486f-45f0-8207-9a2c3945481f#filename=565bcd6aabeb1e87ff3cdd6565582a5307214b59.png" alt="John Winquist" class="w-full h-full object-cover grayscale"></div>
                 <div class="flex items-start justify-between w-full">
                     <div class="flex-1 text-left">
                         <h3 class="mb-1 text-gray-100">John Winquist</h3>
